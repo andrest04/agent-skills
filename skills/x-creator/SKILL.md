@@ -4,7 +4,7 @@ description: "Trigger: X, Twitter, tweet, post or thread for X, grow on X, X mon
 license: MIT
 metadata:
   author: andrest04
-  version: "1.0.0"
+  version: "2.0.0"
 ---
 
 ## Activation Contract
@@ -24,16 +24,32 @@ Load to plan, write, review or measure anything for X: posts, threads, replies, 
 
 ## Decision Gates
 
-| Need | Read |
+Each Academy file separates "What X says" from "Improvements". Where they differ, follow the improvement and tell the author.
+
+| Need | Read in `rules/` |
 |---|---|
-| What to do now, weekly routine, replies, measuring | `rules/guide-growth.md` |
-| Posts and threads | `rules/guide-posts.md` |
-| Payouts, originality, what disqualifies content | `rules/guide-rewards.md` |
-| Promoting an Article | `rules/feature-articles.md` |
-| Clips and long video | `rules/feature-clipping.md` |
-| Subscriptions, Exclusive Threads | `rules/feature-subscriptions.md` |
-| Livestreams | `rules/feature-live.md` |
-| Grok images, video or Bot | `rules/feature-grok.md` |
+| Stage, weekly routine, replies, measuring | `guide-growth.md` |
+| Posts, threads, news | `guide-posts.md` |
+
+**Tools**
+
+| Need | Read in `rules/` |
+|---|---|
+| Articles | `tools-articles.md` |
+| Livestreams | `tools-live-studio.md` |
+| AI images | `tools-grok-images.md` |
+| AI video | `tools-grok-videos.md` |
+| AI assistant for a creator's workflow | `tools-grok-bot.md` |
+| Clips, long video | `tools-clipping.md` |
+
+**Monetization**
+
+| Need | Read in `rules/` |
+|---|---|
+| Payouts, originality | `monetization-original-content-rewards.md` |
+| Subscriptions, price, retention | `monetization-creator-subscriptions.md` |
+| Partly locked threads | `monetization-exclusive-threads.md` |
+| Contests and what won | `monetization-contest-odyssey.md`, `monetization-contest-grok-ad.md`, `monetization-contest-article.md` |
 
 ## Execution Steps
 
@@ -41,7 +57,7 @@ Load to plan, write, review or measure anything for X: posts, threads, replies, 
 2. Find the stage in `rules/guide-growth.md`. Drop any feature the account cannot use yet.
 3. Agree on one reader and one point per piece. Read the matching rule file.
 4. Draft in the author's language and voice. Run the `humanizer` skill if installed.
-5. Check the draft against the Hard Rules and the checklist in `rules/guide-rewards.md`.
+5. Check the draft against the Hard Rules and the checklist in `rules/monetization-original-content-rewards.md`.
 6. Show the full package: text, media, audience, link position, time, follow-ups. Wait for approval.
 7. After publishing, open the live post, verify it, and record its link and review date.
 
@@ -51,6 +67,6 @@ Return: the text ready to paste, media needed, what the author adds, follow-up p
 
 ## References
 
-- `rules/guide-*.md` (3): growth, posts, rewards.
-- `rules/feature-*.md` (5): Articles, clipping, subscriptions, live, Grok.
+- `rules/guide-*.md` (2): growth, posts.
+- `rules/tools-*.md` (6) and `rules/monetization-*.md` (6): one file per Academy guide.
 - `rules/sources.md`: official pages and the date each was read.

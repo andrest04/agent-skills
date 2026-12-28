@@ -14,7 +14,7 @@ Read the real figures in Creator Studio; never estimate them.
 | In Rewards, below the Subscriptions thresholds | Original work that verified users see on Home | Paywalls |
 | Eligible for Subscriptions | Free work for reach, plus a paid format | |
 
-Thresholds are in `guide-rewards.md` and `feature-subscriptions.md`.
+Thresholds are in `monetization-original-content-rewards.md` and `monetization-creator-subscriptions.md`.
 
 ### What X advises
 
