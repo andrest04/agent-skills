@@ -1,10 +1,10 @@
 ---
 name: design-patterns
-description: "Trigger: design pattern, patron de diseno, SOLID, Clean/Hexagonal/Screaming Architecture, atomic design, container-presentational, overengineering. Picks a fit."
+description: "Chooses the simplest design pattern or architecture that solves a concrete problem, or recommends none. Use when picking or comparing GoF patterns, reviewing SOLID violations, applying Clean, Hexagonal or Screaming Architecture, structuring UI with atomic design or container/presentational, refactoring for maintainability, or when code looks over-engineered. Also use for \"patrón de diseño\" requests."
 license: MIT
 metadata:
   author: andrest04
-  version: "1.1"
+  version: "1.1.1"
 ---
 
 ## Activation Contract
