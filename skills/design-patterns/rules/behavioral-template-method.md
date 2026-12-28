@@ -9,6 +9,8 @@ source: https://refactoring.guru/design-patterns/template-method
 
 **Intent**: Defines an algorithm's skeleton in a superclass, letting subclasses override specific steps without changing the overall structure.
 
-**Problem to Solution**: Multiple classes with similar processing algorithms duplicate everything except a few format-specific steps, so break the algorithm into step methods, call them from one template method, and let subclasses override only the steps that vary.
+**Problem → Solution**: Multiple classes with similar processing algorithms duplicate everything except a few format-specific steps → break the algorithm into step methods, call them from one template method, and let subclasses override only the steps that vary.
 
-**Avoid when**: Clients need more freedom than the fixed algorithm skeleton allows, it risks violating the Liskov Substitution Principle, or the number of steps has grown enough to make it hard to maintain.
+**Avoid when**: Clients need more freedom than the fixed skeleton allows, variants must be swapped at runtime, or a subclass would have to disable a step (a Liskov Substitution violation). Risk: the more steps, the harder it is to maintain.
+
+**Simpler alternative**: One function that receives the varying steps as function parameters.

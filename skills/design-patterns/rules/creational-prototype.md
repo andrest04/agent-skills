@@ -11,4 +11,6 @@ source: https://refactoring.guru/design-patterns/prototype
 
 **Problem → Solution**: Copying an object directly is problematic because some fields are private and inaccessible, and the copying code ends up depending on concrete types → let objects clone themselves through a common interface, so copies are made without knowing the concrete class.
 
-**Avoid when**: The object graph has circular references — cloning gets tricky, and every participating class must correctly implement its own clone method.
+**Avoid when**: Objects are plain data, their concrete class is known at the copy site, or the object graph has circular references. Risk: every participating class must implement its own clone method correctly.
+
+**Simpler alternative**: The language's copy facility: object spread, `structuredClone`, or a copy constructor.

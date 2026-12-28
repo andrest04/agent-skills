@@ -9,6 +9,8 @@ source: https://refactoring.guru/design-patterns/mediator
 
 **Intent**: Reduces chaotic, direct dependencies between a set of objects.
 
-**Problem to Solution**: Components (e.g. form elements) become tightly coupled to each other, making them hard to reuse independently, so have components communicate indirectly through a mediator object instead of directly with each other.
+**Problem → Solution**: Components (e.g. form elements) become tightly coupled to each other, making them hard to reuse independently → have components communicate indirectly through a mediator object instead of directly with each other.
 
-**Avoid when**: Nobody is watching its growth; a mediator can evolve into a God Object over time.
+**Avoid when**: Only two or three components interact, or their communication is one-directional. Risk: the mediator can evolve into a god object; split it by interaction when unrelated flows accumulate.
+
+**Simpler alternative**: Lift the shared state to the parent component and pass callbacks down.

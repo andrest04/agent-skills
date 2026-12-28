@@ -19,13 +19,13 @@ npx skills add andrest04/agent-skills --skill design-patterns
 
 | Skill | Description |
 | --- | --- |
-| [`design-patterns`](skills/design-patterns/SKILL.md) | Choose and apply the right software design pattern or architecture style: GoF catalog (aligned to [refactoring.guru](https://refactoring.guru/design-patterns/catalog)), SOLID as forces not a checklist, Clean/Hexagonal/Screaming Architecture, Atomic Design, Container/Presentational. |
+| [`design-patterns`](skills/design-patterns/SKILL.md) | Choose and apply the right software design pattern or architecture style: GoF catalog (aligned to [refactoring.guru](https://refactoring.guru/design-patterns/catalog)), symptom-to-pattern selection, lookalike comparison, simpler alternatives, SOLID as forces not a checklist, Clean/Hexagonal/Screaming Architecture, Atomic Design, Container/Presentational. |
 
 More skills land here over time — this is a living collection, not a one-off drop.
 
 ## Adding or updating a skill
 
-1. Create `skills/<name>/SKILL.md` (frontmatter: `name`, `description`, `license`, `metadata.author`, `metadata.version`) plus a `rules/<category>-<slug>.md` file per concept it covers — see `skills/design-patterns` for the reference layout.
+1. Create `skills/<name>/SKILL.md` (frontmatter: `name`, `description`, `license`, `metadata.author`, `metadata.version`) plus a `rules/<category>-<slug>.md` file per concept it covers (use the `guide-` prefix for cross-cutting selection guides) — see `skills/design-patterns` for the reference layout.
 2. Update the table above.
 3. Commit and push to `main` — skills.sh reads straight from the repo, there's no separate publish step.
 

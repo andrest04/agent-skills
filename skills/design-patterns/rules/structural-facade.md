@@ -11,4 +11,6 @@ source: https://refactoring.guru/design-patterns/facade
 
 **Problem → Solution**: Business logic becomes tightly coupled to a complex subsystem's implementation details, hurting comprehension and maintenance → introduce a facade class that exposes only the features clients actually need and hides the rest.
 
-**Avoid when**: It risks becoming a god object coupled to the whole app, and it trades away access to the subsystem's advanced capabilities for simplicity.
+**Avoid when**: The subsystem is already small, there is a single call site, or clients need most of its advanced capabilities. Risk: it can become a god object coupled to the whole app; split it by use case.
+
+**Simpler alternative**: One helper function covering the single workflow you need.

@@ -12,3 +12,5 @@ source: https://refactoring.guru/design-patterns/composite
 **Problem → Solution**: Computing a value (e.g. price) across nested simple and composite elements (boxes containing products and other boxes) forces awkward handling of each type and nesting level → give every element a shared interface that recursively delegates the operation, so clients don't need to know concrete classes.
 
 **Avoid when**: The element types differ so much functionally that forcing a unified interface would overgeneralize and hurt clarity.
+
+**Simpler alternative**: A recursive function over a plain nested data structure.

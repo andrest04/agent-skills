@@ -1,20 +1,21 @@
 ---
 name: design-patterns
-description: "Trigger: design pattern, SOLID, Clean Architecture, Hexagonal Architecture, Screaming Architecture, atomic design, container-presentational, over-engineering, patron de diseno, refactor for maintainability. Picks the pattern the problem forces."
+description: "Trigger: design pattern, patron de diseno, SOLID, Clean/Hexagonal/Screaming Architecture, atomic design, container-presentational, overengineering. Picks a fit."
 license: MIT
 metadata:
   author: andrest04
-  version: "1.0"
+  version: "1.1"
 ---
 
 ## Activation Contract
 
-Load when picking a design pattern for a concrete problem, reviewing code for SOLID violations, choosing between Clean/Hexagonal/Screaming Architecture, structuring UI with atomic design or container/presentational, or when a pattern is proposed with no forcing problem behind it.
+Load when picking a design pattern for a concrete problem, reviewing code for SOLID violations, choosing between Clean/Hexagonal/Screaming Architecture, structuring UI with atomic design or container/presentational, refactoring for maintainability, or when a pattern is proposed with no forcing problem behind it.
 
 ## Hard Rules
 
 - Name the forcing problem before naming a pattern: what varies, what must stay closed to change.
 - Indirection that removes no duplication and isolates no real axis of change is over-engineering — reject it.
+- "No pattern" is a valid answer. Prefer the rule's simpler alternative unless you can state why it fails here.
 - Apply a SOLID principle only when its violation causes a real symptom (rigidity, fragility, immobility) — not as a checklist.
 - Clean/Hexagonal Architecture: dependencies point inward only; domain/use-case code imports nothing from framework, DB, or transport.
 - Screaming Architecture: top-level folders name the business domain (`billing/`), never the framework (`controllers/`).
@@ -23,28 +24,29 @@ Load when picking a design pattern for a concrete problem, reviewing code for SO
 
 ## Decision Gates
 
-| Symptom | Pattern family | Rule prefix |
-|---|---|---|
-| Object creation scattered or duplicated | Creational (Factory Method, Builder, Singleton, Prototype, Abstract Factory) | `rules/creational-*` |
-| Incompatible interfaces or subsystems must cooperate | Structural (Adapter, Facade, Decorator, Composite, Bridge, Proxy, Flyweight) | `rules/structural-*` |
-| Behavior or algorithm must vary at runtime | Behavioral (Strategy, Observer, Command, State, +6 more) | `rules/behavioral-*` |
-| Business logic coupled to framework/DB/UI, folders mirror the framework, UI markup duplicated across granularities, or a component mixes fetching with rendering | Architecture style (Clean/Hexagonal, Screaming, Atomic Design, Container/Presentational) | `rules/architecture-*` |
+If several rows match, read each matching file.
+
+| Situation | Read |
+|---|---|
+| A concrete symptom, no pattern chosen yet | `rules/guide-selection.md` |
+| Two or more patterns seem to fit | `rules/guide-lookalikes.md` |
+| SOLID review, a SOLID principle cited as justification, or rigid/fragile code | `rules/guide-solid.md` |
+| A pattern or architecture is already named or proposed | Its rule file, starting with "Avoid when" |
 
 ## Execution Steps
 
 1. State the forcing problem in one sentence: what changes, what must not break.
-2. Match it in the Decision Gate table, then read the matching `rules/<prefix>-*.md` files for intent, problem/solution, and when to avoid.
-3. Propose the smallest pattern that solves it — reject heavier variants applied "for the future."
+2. Read the guide matching the Decision Gate, then only the rule files of the candidate patterns.
+3. Check "Avoid when" and "Simpler alternative" for each candidate; stop at the simplest option that solves the problem.
 4. If code already violates the pattern's shape, cite the violation (file/line) before the fix.
 5. Confirm the pattern doesn't cross an existing architecture boundary (e.g., a Strategy inside a Hexagonal domain layer must not import infra).
 
 ## Output Contract
 
-Report: forcing problem, pattern(s) proposed, one-sentence trade-off, file/line of any violation found.
+Report: forcing problem, pattern proposed (or "no pattern"), simpler alternative considered and why it was accepted or rejected, one-sentence trade-off, file/line of any violation found (omit when no code was provided). If the simpler alternative is a lighter form of the pattern (e.g., a wrapper function for Decorator), name the pattern and say "lightweight form".
 
 ## References
 
-One rule file per pattern under `rules/`, named `<category>-<pattern-slug>.md`:
-
-- `rules/creational-*.md` (5) and `rules/structural-*.md` (7) and `rules/behavioral-*.md` (10) — the 22 GoF patterns, matching refactoring.guru's catalog order, each with intent, problem/solution, when to avoid, and its source URL.
-- `rules/architecture-*.md` (4) — Clean/Hexagonal Architecture, Screaming Architecture, Atomic Design, Container/Presentational (not from refactoring.guru).
+- `rules/guide-*.md` (3) — symptom-to-pattern selection, lookalike comparison, SOLID.
+- `rules/creational-*.md` (5), `rules/structural-*.md` (7), `rules/behavioral-*.md` (10) — GoF patterns, one per file.
+- `rules/architecture-*.md` (4) — Clean/Hexagonal, Screaming, Atomic Design, Container/Presentational.
