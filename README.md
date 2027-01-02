@@ -22,6 +22,7 @@ npx skills add andrest04/agent-skills --skill design-patterns
 | [`design-patterns`](skills/design-patterns/SKILL.md) | Choose and apply the right software design pattern or architecture style: GoF catalog (aligned to [refactoring.guru](https://refactoring.guru/design-patterns/catalog)), symptom-to-pattern selection, lookalike comparison, simpler alternatives, SOLID as forces not a checklist, Clean/Hexagonal/Screaming Architecture, Atomic Design, Container/Presentational. |
 | [`article-writer`](skills/article-writer/SKILL.md) | Turn research, a project or notes into a fact-checked article: brief, claim table, structure by article type, editing passes and launch. Verified formats and AI disclosure rules for X, LinkedIn, Medium, DEV, Substack and your own site. |
 | [`x-creator`](skills/x-creator/SKILL.md) | Plan, write and measure content for X: growth by account stage, posts and threads, Article promotion, clips, subscriptions, livestreams and Grok, checked against the X Creator Academy and its payout rules. |
+| [`bun-docs`](skills/bun-docs/SKILL.md) | Write, debug and migrate code on [Bun](https://bun.com) from a local, unmodified copy of every official docs page: guides, runtime, package manager, tests, bundler, compiler, linter, formatter. Includes a script to refresh the copy. |
 
 More skills land here over time — this is a living collection, not a one-off drop.
 

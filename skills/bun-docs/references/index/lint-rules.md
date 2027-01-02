@@ -1,0 +1,1050 @@
+# Bun docs index: lint-rules
+
+- [bun:test/consistent-test-filename](../docs/lint/rules/bun-test/consistent-test-filename.md): Require test files to follow one naming pattern
+- [bun:test/consistent-test-it](../docs/lint/rules/bun-test/consistent-test-it.md): Enforce one of `test` or `it` for defining tests
+- [bun:test/expect-expect](../docs/lint/rules/bun-test/expect-expect.md): Require every test to make at least one assertion
+- [bun:test/max-expects](../docs/lint/rules/bun-test/max-expects.md): Enforce a maximum number of `expect()` calls in a test
+- [bun:test/max-nested-describe](../docs/lint/rules/bun-test/max-nested-describe.md): Enforce a maximum depth of nested `describe()` calls
+- [bun:test/no-alias-methods](../docs/lint/rules/bun-test/no-alias-methods.md): Disallow matcher aliases such as `toBeCalled` in favor of `toHaveBeenCalled`
+- [bun:test/no-commented-out-tests](../docs/lint/rules/bun-test/no-commented-out-tests.md): Disallow tests that are inside a comment
+- [bun:test/no-conditional-expect](../docs/lint/rules/bun-test/no-conditional-expect.md): Disallow `expect` inside `if`, `catch` and other code that only runs sometimes
+- [bun:test/no-conditional-in-test](../docs/lint/rules/bun-test/no-conditional-in-test.md): Disallow `if`, `switch`, `? :`, `&&`, `||` and `??` inside a test
+- [bun:test/no-conditional-tests](../docs/lint/rules/bun-test/no-conditional-tests.md): Disallow `test` and `describe` inside an `if` statement
+- [bun:test/no-disabled-tests](../docs/lint/rules/bun-test/no-disabled-tests.md): Disallow skipped tests such as `test.skip`, `xtest` and `xdescribe`
+- [bun:test/no-done-callback](../docs/lint/rules/bun-test/no-done-callback.md): Disallow the `done` callback in tests and hooks in favor of promises
+- [bun:test/no-duplicate-hooks](../docs/lint/rules/bun-test/no-duplicate-hooks.md): Disallow using the same hook twice in one `describe` block
+- [bun:test/no-export](../docs/lint/rules/bun-test/no-export.md): Disallow exports from a file that has tests
+- [bun:test/no-focused-tests](../docs/lint/rules/bun-test/no-focused-tests.md): Disallow `test.only` and `describe.only`
+- [bun:test/no-hooks](../docs/lint/rules/bun-test/no-hooks.md): Disallow `beforeAll`, `beforeEach`, `afterEach` and `afterAll`
+- [bun:test/no-identical-title](../docs/lint/rules/bun-test/no-identical-title.md): Disallow two tests or two `describe` blocks with the same title in one block
+- [bun:test/no-interpolation-in-snapshots](../docs/lint/rules/bun-test/no-interpolation-in-snapshots.md): Disallow `${}` in inline snapshots
+- [bun:test/no-large-snapshots](../docs/lint/rules/bun-test/no-large-snapshots.md): Disallow snapshots that are longer than a set number of lines
+- [bun:test/no-restricted-jest-methods](../docs/lint/rules/bun-test/no-restricted-jest-methods.md): Disallow the `jest` and `vi` methods that you list
+- [bun:test/no-restricted-matchers](../docs/lint/rules/bun-test/no-restricted-matchers.md): Disallow the matchers and modifiers you list
+- [bun:test/no-standalone-expect](../docs/lint/rules/bun-test/no-standalone-expect.md): Disallow `expect` outside of a `test` or `it` block
+- [bun:test/no-test-prefixes](../docs/lint/rules/bun-test/no-test-prefixes.md): Require `.skip` instead of the `x` prefix
+- [bun:test/no-test-return-statement](../docs/lint/rules/bun-test/no-test-return-statement.md): Disallow `return expect(..)` in a test
+- [bun:test/no-unneeded-async-expect-function](../docs/lint/rules/bun-test/no-unneeded-async-expect-function.md): Disallow an async function around a single awaited call in `expect`
+- [bun:test/padding-around-after-all-blocks](../docs/lint/rules/bun-test/padding-around-after-all-blocks.md): Require a blank line before each `afterAll` call
+- [bun:test/padding-around-test-blocks](../docs/lint/rules/bun-test/padding-around-test-blocks.md): Require a blank line before each `test` and `it` call
+- [bun:test/prefer-called-once](../docs/lint/rules/bun-test/prefer-called-once.md): Require `toHaveBeenCalledOnce()` instead of `toHaveBeenCalledTimes(1)`
+- [bun:test/prefer-called-times](../docs/lint/rules/bun-test/prefer-called-times.md): Require `toHaveBeenCalledTimes(1)` instead of `toHaveBeenCalledOnce()`
+- [bun:test/prefer-called-with](../docs/lint/rules/bun-test/prefer-called-with.md): Require `toHaveBeenCalledWith()` instead of `toHaveBeenCalled()`
+- [bun:test/prefer-comparison-matcher](../docs/lint/rules/bun-test/prefer-comparison-matcher.md): Require matchers such as `toBeGreaterThan()` instead of comparing inside `expect()`
+- [bun:test/prefer-describe-function-title](../docs/lint/rules/bun-test/prefer-describe-function-title.md): Require `describe(fn, ...)` instead of a string with the name of an imported function
+- [bun:test/prefer-each](../docs/lint/rules/bun-test/prefer-each.md): Require `test.each` and `describe.each` instead of a loop around tests
+- [bun:test/prefer-ending-with-an-expect](../docs/lint/rules/bun-test/prefer-ending-with-an-expect.md): Require the last statement of a test to be an assertion
+- [bun:test/prefer-equality-matcher](../docs/lint/rules/bun-test/prefer-equality-matcher.md): Require `toBe` or `toEqual` instead of comparing with `===` inside `expect`
+- [bun:test/prefer-expect-assertions](../docs/lint/rules/bun-test/prefer-expect-assertions.md): Require `expect.assertions()` or `expect.hasAssertions()` at the start of every test
+- [bun:test/prefer-expect-resolves](../docs/lint/rules/bun-test/prefer-expect-resolves.md): Require `await expect(promise).resolves` instead of `expect(await promise)`
+- [bun:test/prefer-expect-type-of](../docs/lint/rules/bun-test/prefer-expect-type-of.md): Require `toBeTypeOf` instead of `expect(typeof value).toBe(...)`
+- [bun:test/prefer-hooks-in-order](../docs/lint/rules/bun-test/prefer-hooks-in-order.md): Require hooks to be written in the order they run
+- [bun:test/prefer-hooks-on-top](../docs/lint/rules/bun-test/prefer-hooks-on-top.md): Require hooks to come before the tests in their block
+- [bun:test/prefer-lowercase-title](../docs/lint/rules/bun-test/prefer-lowercase-title.md): Require the titles of tests and `describe` blocks to start with a lowercase letter
+- [bun:test/prefer-mock-promise-shorthand](../docs/lint/rules/bun-test/prefer-mock-promise-shorthand.md): Require `mockResolvedValue()` and `mockRejectedValue()` for mocks that return a promise
+- [bun:test/prefer-mock-return-shorthand](../docs/lint/rules/bun-test/prefer-mock-return-shorthand.md): Require `mockReturnValue()` for a mock that only returns a value
+- [bun:test/prefer-snapshot-hint](../docs/lint/rules/bun-test/prefer-snapshot-hint.md): Require a hint on `toMatchSnapshot()` and `toThrowErrorMatchingSnapshot()`
+- [bun:test/prefer-spy-on](../docs/lint/rules/bun-test/prefer-spy-on.md): Require `spyOn()` instead of assigning `jest.fn()` to a property
+- [bun:test/prefer-strict-boolean-matchers](../docs/lint/rules/bun-test/prefer-strict-boolean-matchers.md): Require `toBe(true)` and `toBe(false)` instead of `toBeTruthy()` and `toBeFalsy()`
+- [bun:test/prefer-strict-equal](../docs/lint/rules/bun-test/prefer-strict-equal.md): Require `toStrictEqual()` instead of `toEqual()`
+- [bun:test/prefer-to-be](../docs/lint/rules/bun-test/prefer-to-be.md): Require `toBe()` for primitive literals, and `toBeNull()`, `toBeUndefined()`, `toBeNaN()`
+- [bun:test/prefer-to-be-falsy](../docs/lint/rules/bun-test/prefer-to-be-falsy.md): Require `toBeFalsy()` instead of `toBe(false)`
+- [bun:test/prefer-to-be-truthy](../docs/lint/rules/bun-test/prefer-to-be-truthy.md): Require `toBeTruthy()` instead of `toBe(true)`
+- [bun:test/prefer-to-contain](../docs/lint/rules/bun-test/prefer-to-contain.md): Require `toContain()` instead of comparing the result of `includes()` with a boolean
+- [bun:test/prefer-to-have-been-called](../docs/lint/rules/bun-test/prefer-to-have-been-called.md): Require `not.toHaveBeenCalled()` instead of `toHaveBeenCalledTimes(0)`
+- [bun:test/prefer-to-have-been-called-times](../docs/lint/rules/bun-test/prefer-to-have-been-called-times.md): Require `toHaveBeenCalledTimes()` instead of checking the length of `mock.calls`
+- [bun:test/prefer-to-have-length](../docs/lint/rules/bun-test/prefer-to-have-length.md): Require `toHaveLength()` instead of comparing the `length` property
+- [bun:test/prefer-todo](../docs/lint/rules/bun-test/prefer-todo.md): Require `test.todo` for tests that have no body yet
+- [bun:test/require-hook](../docs/lint/rules/bun-test/require-hook.md): Require setup and teardown code to be inside a hook
+- [bun:test/require-mock-type-parameters](../docs/lint/rules/bun-test/require-mock-type-parameters.md): Require a type parameter on `jest.fn()` and `vi.fn()`
+- [bun:test/require-test-timeout](../docs/lint/rules/bun-test/require-test-timeout.md): Require every test to set a timeout
+- [bun:test/require-to-throw-message](../docs/lint/rules/bun-test/require-to-throw-message.md): Require `toThrow()` to say which error it expects
+- [bun:test/require-top-level-describe](../docs/lint/rules/bun-test/require-top-level-describe.md): Require tests and hooks to be inside a `describe` block
+- [bun:test/valid-describe-callback](../docs/lint/rules/bun-test/valid-describe-callback.md): Require `describe` to get a callback that is a function with no parameters
+- [bun:test/valid-expect](../docs/lint/rules/bun-test/valid-expect.md): Require `expect` to get a value, end in a called matcher, and be awaited when it is async
+- [bun:test/valid-expect-in-promise](../docs/lint/rules/bun-test/valid-expect-in-promise.md): Require a promise chain that contains `expect` to be awaited or returned from the test
+- [bun:test/valid-title](../docs/lint/rules/bun-test/valid-title.md): Require test and `describe` titles to be non-empty, with no stray spaces or repeated prefix
+- [bun:test/warn-todo](../docs/lint/rules/bun-test/warn-todo.md): Disallow `.todo` on `test`, `it` and `describe`
+- [bun/axios-no-unbounded-requests](../docs/lint/rules/bun/axios-no-unbounded-requests.md): Require an axios request to have a `timeout` or a `signal`
+- [bun/consistent-directive-prefix](../docs/lint/rules/bun/consistent-directive-prefix.md): Require comments that turn rules off to start with the same word, `eslint` or `oxlint`
+- [bun/fast-check-no-unseeded-random](../docs/lint/rules/bun/fast-check-no-unseeded-random.md): Disallow `Math.random()` and `fc.sample()` inside a fast-check property
+- [bun/format](../docs/lint/rules/bun/format.md): Require code to be formatted the way `bun fmt` prints it
+- [bun/jsx-no-forbidden-nesting](../docs/lint/rules/bun/jsx-no-forbidden-nesting.md): Disallow a JSX element inside another element that cannot contain it
+- [bun/no-array-just-to-count](../docs/lint/rules/bun/no-array-just-to-count.md): Disallow `.split(separator).length` with a one-character separator
+- [bun/no-cast-to-brand](../docs/lint/rules/bun/no-cast-to-brand.md): Disallow casts to a branded type outside the module that declares it
+- [bun/no-console-window-flash](../docs/lint/rules/bun/no-console-window-flash.md): Require `windowsHide` for a child process that does not share a stream with its parent
+- [bun/no-cwd-dependent-path](../docs/lint/rules/bun/no-cwd-dependent-path.md): Disallow relative paths that depend on the directory the process was started in
+- [bun/no-eager-dynamic-import](../docs/lint/rules/bun/no-eager-dynamic-import.md): Disallow `import()` that runs as soon as the module is loaded
+- [bun/no-eager-native-addon](../docs/lint/rules/bun/no-eager-native-addon.md): Disallow loading a `.node` native addon as soon as the module is loaded
+- [bun/no-env-at-module-scope](../docs/lint/rules/bun/no-env-at-module-scope.md): Disallow reading environment variables as soon as the module is loaded
+- [bun/no-literal-temp-dir](../docs/lint/rules/bun/no-literal-temp-dir.md): Disallow hard-coded temporary directories such as `/tmp` in favor of `os.tmpdir()`
+- [bun/no-negative-repeat-count](../docs/lint/rules/bun/no-negative-repeat-count.md): Disallow a `repeat()` count that comes from a subtraction and can be negative
+- [bun/no-redundant-catch-type](../docs/lint/rules/bun/no-redundant-catch-type.md): Disallow `: unknown` on the variable of a `catch` clause
+- [bun/no-restricted-text](../docs/lint/rules/bun/no-restricted-text.md): Disallow text that matches a pattern in strings, templates, JSX text, comments, and regular expressions
+- [bun/no-side-effects-on-import](../docs/lint/rules/bun/no-side-effects-on-import.md): Disallow top-level statements that call something or assign to a property
+- [bun/no-unhandled-emitter-errors](../docs/lint/rules/bun/no-unhandled-emitter-errors.md): Require an `error` listener on event emitters that Node.js functions return
+- [bun/no-unportable-commands](../docs/lint/rules/bun/no-unportable-commands.md): Disallow starting a process with a command that does not work the same on every system
+- [bun/no-useless-spread-fallback](../docs/lint/rules/bun/no-useless-spread-fallback.md): Disallow an empty object as the fallback in `...(condition ? value : {})`
+- [bun/prefer-builtin-sleep](../docs/lint/rules/bun/prefer-builtin-sleep.md): Prefer `Bun.sleep()` to a promise that only waits for `setTimeout`
+- [bun/prefer-local-module](../docs/lint/rules/bun/prefer-local-module.md): Require importing a package through the module in your project that wraps it
+- [bun/prefer-timeout-signal](../docs/lint/rules/bun/prefer-timeout-signal.md): Prefer `AbortSignal.timeout()` to an `AbortController` that only a timer aborts
+- [bun/prefer-url-for-sibling-files](../docs/lint/rules/bun/prefer-url-for-sibling-files.md): Prefer `new URL("./file", import.meta.url)` to a path joined onto the module's directory
+- [bun/react-no-latest-value-ref](../docs/lint/rules/bun/react-no-latest-value-ref.md): Disallow a ref that is set to the latest value on every render
+- [bun/react-no-local-render-helpers](../docs/lint/rules/bun/react-no-local-render-helpers.md): Disallow `renderItem()` functions that are defined inside a component and used in its JSX
+- [bun/react-no-namespace-hooks](../docs/lint/rules/bun/react-no-namespace-hooks.md): Require React hooks to be imported by name: `useState()`, not `React.useState()`
+- [bun/react-prefer-updater-function](../docs/lint/rules/bun/react-prefer-updater-function.md): Prefer `setItems(previous => ..)` to a new array or object made from the state of the last render
+- [bun/zod-prefer-lazy-schema](../docs/lint/rules/bun/zod-prefer-lazy-schema.md): Disallow building a validation schema while the module loads
+- [accessor-pairs](../docs/lint/rules/eslint/accessor-pairs.md): Require a getter for every setter in objects and classes
+- [array-callback-return](../docs/lint/rules/eslint/array-callback-return.md): Require callbacks of array methods such as `map` and `filter` to return a value
+- [arrow-body-style](../docs/lint/rules/eslint/arrow-body-style.md): Enforce one style for the braces around arrow function bodies
+- [block-scoped-var](../docs/lint/rules/eslint/block-scoped-var.md): Disallow using a `var` outside the block it is declared in
+- [callback-return](../docs/lint/rules/eslint/callback-return.md): Require `return` when calling a callback (deprecated)
+- [camelcase](../docs/lint/rules/eslint/camelcase.md): Require camelCase names for variables, functions and properties
+- [capitalized-comments](../docs/lint/rules/eslint/capitalized-comments.md): Require comments to start with a capital letter, or forbid it
+- [class-methods-use-this](../docs/lint/rules/eslint/class-methods-use-this.md): Require class methods to use `this`
+- [complexity](../docs/lint/rules/eslint/complexity.md): Enforce a maximum number of branches in a function
+- [consistent-return](../docs/lint/rules/eslint/consistent-return.md): Require every `return` in a function to have a value, or none of them
+- [consistent-this](../docs/lint/rules/eslint/consistent-this.md): Enforce one name for variables that hold `this`
+- [constructor-super](../docs/lint/rules/eslint/constructor-super.md): Require `super()` to be called exactly once in the constructor of a derived class
+- [curly](../docs/lint/rules/eslint/curly.md): Require braces around the bodies of `if`, `else` and loops
+- [default-case](../docs/lint/rules/eslint/default-case.md): Require a `default` case in every `switch`
+- [default-case-last](../docs/lint/rules/eslint/default-case-last.md): Require `default` to be the last clause of a `switch`
+- [default-param-last](../docs/lint/rules/eslint/default-param-last.md): Require parameters with a default value to come after the required ones
+- [dot-notation](../docs/lint/rules/eslint/dot-notation.md): Require `user.name` instead of `user["name"]`
+- [eqeqeq](../docs/lint/rules/eslint/eqeqeq.md): Require `===` and `!==` instead of `==` and `!=`
+- [for-direction](../docs/lint/rules/eslint/for-direction.md): Require the update clause of a `for` loop to move the counter toward the end of the loop
+- [func-name-matching](../docs/lint/rules/eslint/func-name-matching.md): Require a function expression's name to match the variable or property it is assigned to
+- [func-names](../docs/lint/rules/eslint/func-names.md): Require or disallow names for `function` expressions
+- [func-style](../docs/lint/rules/eslint/func-style.md): Enforce one way to define functions: declarations, or expressions assigned to variables
+- [getter-return](../docs/lint/rules/eslint/getter-return.md): Require getters to return a value
+- [global-require](../docs/lint/rules/eslint/global-require.md): Require `require()` calls to be at the top level of the module (deprecated)
+- [grouped-accessor-pairs](../docs/lint/rules/eslint/grouped-accessor-pairs.md): Require the getter and setter of a property to be next to each other
+- [guard-for-in](../docs/lint/rules/eslint/guard-for-in.md): Require the body of a `for...in` loop to be guarded by an `if`
+- [handle-callback-err](../docs/lint/rules/eslint/handle-callback-err.md): Require callbacks to use their error parameter (deprecated)
+- [id-blacklist](../docs/lint/rules/eslint/id-blacklist.md): Disallow the identifier names you list (old name of `id-denylist`) (deprecated)
+- [id-denylist](../docs/lint/rules/eslint/id-denylist.md): Disallow the identifier names you list
+- [id-length](../docs/lint/rules/eslint/id-length.md): Enforce a minimum and a maximum length for identifier names
+- [id-match](../docs/lint/rules/eslint/id-match.md): Require identifier names to match a regular expression
+- [init-declarations](../docs/lint/rules/eslint/init-declarations.md): Require or disallow a value in variable declarations
+- [logical-assignment-operators](../docs/lint/rules/eslint/logical-assignment-operators.md): Require or disallow the logical assignment operators `||=`, `&&=` and `??=`
+- [max-classes-per-file](../docs/lint/rules/eslint/max-classes-per-file.md): Enforce a maximum number of classes per file
+- [max-depth](../docs/lint/rules/eslint/max-depth.md): Enforce a maximum depth that blocks can be nested
+- [max-lines](../docs/lint/rules/eslint/max-lines.md): Enforce a maximum number of lines per file
+- [max-lines-per-function](../docs/lint/rules/eslint/max-lines-per-function.md): Enforce a maximum number of lines in a function
+- [max-nested-callbacks](../docs/lint/rules/eslint/max-nested-callbacks.md): Enforce a maximum depth that callbacks can be nested
+- [max-params](../docs/lint/rules/eslint/max-params.md): Enforce a maximum number of parameters in function definitions
+- [max-statements](../docs/lint/rules/eslint/max-statements.md): Enforce a maximum number of statements in a function
+- [new-cap](../docs/lint/rules/eslint/new-cap.md): Require constructor names to begin with a capital letter
+- [no-alert](../docs/lint/rules/eslint/no-alert.md): Disallow `alert`, `confirm`, and `prompt`
+- [no-array-constructor](../docs/lint/rules/eslint/no-array-constructor.md): Disallow `Array` constructors in favor of array literals
+- [no-async-promise-executor](../docs/lint/rules/eslint/no-async-promise-executor.md): Disallow an async function as a Promise executor
+- [no-await-in-loop](../docs/lint/rules/eslint/no-await-in-loop.md): Disallow `await` inside of loops
+- [no-bitwise](../docs/lint/rules/eslint/no-bitwise.md): Disallow bitwise operators
+- [no-buffer-constructor](../docs/lint/rules/eslint/no-buffer-constructor.md): Disallow the deprecated `Buffer()` constructor (deprecated)
+- [no-caller](../docs/lint/rules/eslint/no-caller.md): Disallow `arguments.caller` and `arguments.callee`
+- [no-case-declarations](../docs/lint/rules/eslint/no-case-declarations.md): Disallow `let`, `const`, `function` and `class` declarations directly in a `case` clause
+- [no-catch-shadow](../docs/lint/rules/eslint/no-catch-shadow.md): Disallow a `catch` parameter with the name of a variable in the scope around it (deprecated)
+- [no-class-assign](../docs/lint/rules/eslint/no-class-assign.md): Disallow assigning to the name of a class
+- [no-compare-neg-zero](../docs/lint/rules/eslint/no-compare-neg-zero.md): Disallow comparing against `-0`
+- [no-cond-assign](../docs/lint/rules/eslint/no-cond-assign.md): Disallow assignments in the test of `if`, loops and `? :`
+- [no-console](../docs/lint/rules/eslint/no-console.md): Disallow the use of `console`
+- [no-const-assign](../docs/lint/rules/eslint/no-const-assign.md): Disallow reassigning `const`, `using` and `await using` variables
+- [no-constant-binary-expression](../docs/lint/rules/eslint/no-constant-binary-expression.md): Disallow comparisons and `&&`, `||`, `??` that always give the same result
+- [no-constant-condition](../docs/lint/rules/eslint/no-constant-condition.md): Disallow conditions that are always truthy or always falsy
+- [no-constructor-return](../docs/lint/rules/eslint/no-constructor-return.md): Disallow returning a value from a constructor
+- [no-continue](../docs/lint/rules/eslint/no-continue.md): Disallow `continue` statements
+- [no-control-regex](../docs/lint/rules/eslint/no-control-regex.md): Disallow control characters in regular expressions
+- [no-debugger](../docs/lint/rules/eslint/no-debugger.md): Disallow `debugger` statements
+- [no-delete-var](../docs/lint/rules/eslint/no-delete-var.md): Disallow `delete` on variables
+- [no-div-regex](../docs/lint/rules/eslint/no-div-regex.md): Disallow regular expressions that start with `=`
+- [no-dupe-args](../docs/lint/rules/eslint/no-dupe-args.md): Disallow two parameters with the same name in a function
+- [no-dupe-class-members](../docs/lint/rules/eslint/no-dupe-class-members.md): Disallow two class members with the same name
+- [no-dupe-else-if](../docs/lint/rules/eslint/no-dupe-else-if.md): Disallow an `else if` with a condition that an earlier branch already covers
+- [no-dupe-keys](../docs/lint/rules/eslint/no-dupe-keys.md): Disallow two keys with the same name in an object literal
+- [no-duplicate-case](../docs/lint/rules/eslint/no-duplicate-case.md): Disallow two `case` labels with the same test in a `switch`
+- [no-duplicate-imports](../docs/lint/rules/eslint/no-duplicate-imports.md): Disallow importing from the same module more than once in a file
+- [no-else-return](../docs/lint/rules/eslint/no-else-return.md): Disallow `else` after an `if` branch that always returns
+- [no-empty](../docs/lint/rules/eslint/no-empty.md): Disallow empty block statements
+- [no-empty-character-class](../docs/lint/rules/eslint/no-empty-character-class.md): Disallow empty character classes `[]` in regular expressions
+- [no-empty-function](../docs/lint/rules/eslint/no-empty-function.md): Disallow functions with an empty body
+- [no-empty-pattern](../docs/lint/rules/eslint/no-empty-pattern.md): Disallow destructuring patterns that bind nothing
+- [no-empty-static-block](../docs/lint/rules/eslint/no-empty-static-block.md): Disallow empty `static {}` blocks in classes
+- [no-eq-null](../docs/lint/rules/eslint/no-eq-null.md): Disallow comparing with `null` using `==` or `!=`
+- [no-eval](../docs/lint/rules/eslint/no-eval.md): Disallow `eval()`
+- [no-ex-assign](../docs/lint/rules/eslint/no-ex-assign.md): Disallow assigning to the error parameter of a `catch` clause
+- [no-extend-native](../docs/lint/rules/eslint/no-extend-native.md): Disallow adding properties to the prototypes of built-in objects
+- [no-extra-bind](../docs/lint/rules/eslint/no-extra-bind.md): Disallow `.bind()` on functions that do not use `this`
+- [no-extra-boolean-cast](../docs/lint/rules/eslint/no-extra-boolean-cast.md): Disallow `!!` and `Boolean()` where the value is converted to a boolean anyway
+- [no-extra-label](../docs/lint/rules/eslint/no-extra-label.md): Disallow labels on `break` and `continue` that name the innermost loop or `switch`
+- [no-fallthrough](../docs/lint/rules/eslint/no-fallthrough.md): Disallow `case` clauses that run on into the next one
+- [no-func-assign](../docs/lint/rules/eslint/no-func-assign.md): Disallow assigning to the name of a function declaration
+- [no-global-assign](../docs/lint/rules/eslint/no-global-assign.md): Disallow assigning to built-in and other read-only global variables
+- [no-implicit-coercion](../docs/lint/rules/eslint/no-implicit-coercion.md): Require `Boolean()`, `Number()` and `String()` instead of operator tricks like `!!x` and `+x`
+- [no-implicit-globals](../docs/lint/rules/eslint/no-implicit-globals.md): Disallow declarations and assignments that create global variables by accident
+- [no-implied-eval](../docs/lint/rules/eslint/no-implied-eval.md): Disallow passing a string of code to `setTimeout()`, `setInterval()` or `execScript()`
+- [no-import-assign](../docs/lint/rules/eslint/no-import-assign.md): Disallow assigning to imported bindings
+- [no-inline-comments](../docs/lint/rules/eslint/no-inline-comments.md): Disallow comments on the same line as code
+- [no-inner-declarations](../docs/lint/rules/eslint/no-inner-declarations.md): Disallow `function` and, optionally, `var` declarations in nested blocks
+- [no-invalid-regexp](../docs/lint/rules/eslint/no-invalid-regexp.md): Disallow invalid patterns and flags in `RegExp()` and `new RegExp()`
+- [no-invalid-this](../docs/lint/rules/eslint/no-invalid-this.md): Disallow `this` where its value is `undefined`
+- [no-irregular-whitespace](../docs/lint/rules/eslint/no-irregular-whitespace.md): Disallow whitespace characters other than the ordinary space, tab and line break
+- [no-iterator](../docs/lint/rules/eslint/no-iterator.md): Disallow the `__iterator__` property
+- [no-label-var](../docs/lint/rules/eslint/no-label-var.md): Disallow labels that share a name with a variable
+- [no-labels](../docs/lint/rules/eslint/no-labels.md): Disallow labeled statements
+- [no-lone-blocks](../docs/lint/rules/eslint/no-lone-blocks.md): Disallow blocks that do nothing
+- [no-lonely-if](../docs/lint/rules/eslint/no-lonely-if.md): Require `else if` instead of an `if` alone in an `else` block
+- [no-loop-func](../docs/lint/rules/eslint/no-loop-func.md): Disallow functions in loops that use a variable the loop changes
+- [no-loss-of-precision](../docs/lint/rules/eslint/no-loss-of-precision.md): Disallow number literals that cannot be stored exactly as written
+- [no-magic-numbers](../docs/lint/rules/eslint/no-magic-numbers.md): Require numbers to be given a name instead of being used directly
+- [no-misleading-character-class](../docs/lint/rules/eslint/no-misleading-character-class.md): Disallow characters made of several code points inside a regular expression character class
+- [no-mixed-requires](../docs/lint/rules/eslint/no-mixed-requires.md): Disallow `require` calls mixed with other variables in one declaration (deprecated)
+- [no-multi-assign](../docs/lint/rules/eslint/no-multi-assign.md): Disallow chained assignments such as `a = b = c`
+- [no-multi-str](../docs/lint/rules/eslint/no-multi-str.md): Disallow strings that continue on the next line with a backslash
+- [no-native-reassign](../docs/lint/rules/eslint/no-native-reassign.md): Disallow assignments to built-in and other read-only global variables (deprecated)
+- [no-negated-condition](../docs/lint/rules/eslint/no-negated-condition.md): Disallow negated conditions in `if`/`else` and in ternaries
+- [no-negated-in-lhs](../docs/lint/rules/eslint/no-negated-in-lhs.md): Disallow negating the left operand of `in` (deprecated)
+- [no-nested-ternary](../docs/lint/rules/eslint/no-nested-ternary.md): Disallow a ternary inside the branch of another ternary
+- [no-new](../docs/lint/rules/eslint/no-new.md): Disallow `new` when the created object is thrown away
+- [no-new-func](../docs/lint/rules/eslint/no-new-func.md): Disallow creating functions from strings with `Function`
+- [no-new-native-nonconstructor](../docs/lint/rules/eslint/no-new-native-nonconstructor.md): Disallow `new Symbol()` and `new BigInt()`
+- [no-new-object](../docs/lint/rules/eslint/no-new-object.md): Disallow `new Object()` in favor of `{}` (deprecated)
+- [no-new-require](../docs/lint/rules/eslint/no-new-require.md): Disallow `new require(..)` (deprecated)
+- [no-new-symbol](../docs/lint/rules/eslint/no-new-symbol.md): Disallow `new Symbol()` (deprecated)
+- [no-new-wrappers](../docs/lint/rules/eslint/no-new-wrappers.md): Disallow `new String()`, `new Number()` and `new Boolean()`
+- [no-nonoctal-decimal-escape](../docs/lint/rules/eslint/no-nonoctal-decimal-escape.md): Disallow the `\8` and `\9` escapes in strings
+- [no-obj-calls](../docs/lint/rules/eslint/no-obj-calls.md): Disallow calling `Math`, `JSON`, `Reflect`, `Atomics`, `Intl` and `Temporal` as functions
+- [no-object-constructor](../docs/lint/rules/eslint/no-object-constructor.md): Disallow `Object()` and `new Object()` without an argument
+- [no-octal](../docs/lint/rules/eslint/no-octal.md): Disallow number literals that start with `0` followed by a digit
+- [no-octal-escape](../docs/lint/rules/eslint/no-octal-escape.md): Disallow octal escape sequences such as `\251` in strings
+- [no-param-reassign](../docs/lint/rules/eslint/no-param-reassign.md): Disallow assigning to function parameters
+- [no-path-concat](../docs/lint/rules/eslint/no-path-concat.md): Disallow building paths with `+` from `__dirname` or `__filename` (deprecated)
+- [no-plusplus](../docs/lint/rules/eslint/no-plusplus.md): Disallow the `++` and `--` operators
+- [no-process-env](../docs/lint/rules/eslint/no-process-env.md): Disallow `process.env` (deprecated)
+- [no-process-exit](../docs/lint/rules/eslint/no-process-exit.md): Disallow calls to `process.exit()` (deprecated)
+- [no-promise-executor-return](../docs/lint/rules/eslint/no-promise-executor-return.md): Disallow returning a value from the function passed to `new Promise`
+- [no-proto](../docs/lint/rules/eslint/no-proto.md): Disallow the `__proto__` property
+- [no-prototype-builtins](../docs/lint/rules/eslint/no-prototype-builtins.md): Disallow calling `hasOwnProperty` and other `Object.prototype` methods on the object itself
+- [no-redeclare](../docs/lint/rules/eslint/no-redeclare.md): Disallow declaring the same variable twice in one scope
+- [no-regex-spaces](../docs/lint/rules/eslint/no-regex-spaces.md): Disallow several spaces in a row in a regular expression
+- [no-restricted-exports](../docs/lint/rules/eslint/no-restricted-exports.md): Disallow the export names you list, or default exports
+- [no-restricted-globals](../docs/lint/rules/eslint/no-restricted-globals.md): Disallow the global variables you list
+- [no-restricted-imports](../docs/lint/rules/eslint/no-restricted-imports.md): Disallow importing the modules, or the names from them, that you list
+- [no-restricted-modules](../docs/lint/rules/eslint/no-restricted-modules.md): Disallow loading the modules you list with `require()` (deprecated)
+- [no-restricted-properties](../docs/lint/rules/eslint/no-restricted-properties.md): Disallow the object properties you list
+- [no-restricted-syntax](../docs/lint/rules/eslint/no-restricted-syntax.md): Disallow the syntax you describe with selectors
+- [no-return-assign](../docs/lint/rules/eslint/no-return-assign.md): Disallow assignments in `return` statements
+- [no-return-await](../docs/lint/rules/eslint/no-return-await.md): Disallow `return await` where the `await` changes nothing for the caller (deprecated)
+- [no-script-url](../docs/lint/rules/eslint/no-script-url.md): Disallow `javascript:` URLs
+- [no-self-assign](../docs/lint/rules/eslint/no-self-assign.md): Disallow assigning a variable or a property to itself
+- [no-self-compare](../docs/lint/rules/eslint/no-self-compare.md): Disallow comparing a value with itself
+- [no-sequences](../docs/lint/rules/eslint/no-sequences.md): Disallow the comma operator
+- [no-setter-return](../docs/lint/rules/eslint/no-setter-return.md): Disallow returning a value from a setter
+- [no-shadow](../docs/lint/rules/eslint/no-shadow.md): Disallow a variable with the same name as one in an outer scope
+- [no-shadow-restricted-names](../docs/lint/rules/eslint/no-shadow-restricted-names.md): Disallow variables named `undefined`, `NaN`, `Infinity`, `eval`, `arguments` or `globalThis`
+- [no-sparse-arrays](../docs/lint/rules/eslint/no-sparse-arrays.md): Disallow array literals with holes
+- [no-sync](../docs/lint/rules/eslint/no-sync.md): Disallow methods with a name that ends in `Sync` (deprecated)
+- [no-template-curly-in-string](../docs/lint/rules/eslint/no-template-curly-in-string.md): Disallow `${}` placeholders in strings with ordinary quotes
+- [no-ternary](../docs/lint/rules/eslint/no-ternary.md): Disallow the `? :` operator
+- [no-this-before-super](../docs/lint/rules/eslint/no-this-before-super.md): Disallow `this` and `super.x` before `super()` in a constructor
+- [no-throw-literal](../docs/lint/rules/eslint/no-throw-literal.md): Require `throw` to be given something that can be an `Error`
+- [no-unassigned-vars](../docs/lint/rules/eslint/no-unassigned-vars.md): Disallow `let` and `var` variables that are read but never assigned
+- [no-undef](../docs/lint/rules/eslint/no-undef.md): Disallow variables that are not declared anywhere
+- [no-undef-init](../docs/lint/rules/eslint/no-undef-init.md): Disallow initializing a variable to `undefined`
+- [no-undefined](../docs/lint/rules/eslint/no-undefined.md): Disallow the use of `undefined` as a variable
+- [no-underscore-dangle](../docs/lint/rules/eslint/no-underscore-dangle.md): Disallow names that start or end with an underscore
+- [no-unexpected-multiline](../docs/lint/rules/eslint/no-unexpected-multiline.md): Disallow lines that look like a new statement but continue the previous one
+- [no-unmodified-loop-condition](../docs/lint/rules/eslint/no-unmodified-loop-condition.md): Disallow loop conditions that test variables the loop never changes
+- [no-unneeded-ternary](../docs/lint/rules/eslint/no-unneeded-ternary.md): Disallow `? :` where the condition alone says the same
+- [no-unreachable](../docs/lint/rules/eslint/no-unreachable.md): Disallow code after `return`, `throw`, `break`, and `continue` that can never run
+- [no-unreachable-loop](../docs/lint/rules/eslint/no-unreachable-loop.md): Disallow loops with a body that can only run once
+- [no-unsafe-finally](../docs/lint/rules/eslint/no-unsafe-finally.md): Disallow `return`, `throw`, `break`, and `continue` in `finally` blocks
+- [no-unsafe-negation](../docs/lint/rules/eslint/no-unsafe-negation.md): Disallow negating the left operand of `in` and `instanceof`
+- [no-unsafe-optional-chaining](../docs/lint/rules/eslint/no-unsafe-optional-chaining.md): Disallow optional chaining where `undefined` throws an error
+- [no-unused-expressions](../docs/lint/rules/eslint/no-unused-expressions.md): Disallow statements that compute a value and throw it away
+- [no-unused-labels](../docs/lint/rules/eslint/no-unused-labels.md): Disallow labels that no `break` or `continue` refers to
+- [no-unused-private-class-members](../docs/lint/rules/eslint/no-unused-private-class-members.md): Disallow `#private` class members that are never used
+- [no-unused-vars](../docs/lint/rules/eslint/no-unused-vars.md): Disallow variables, functions, imports, and parameters that are never used
+- [no-use-before-define](../docs/lint/rules/eslint/no-use-before-define.md): Disallow using a variable, function, or class above the line that declares it
+- [no-useless-assignment](../docs/lint/rules/eslint/no-useless-assignment.md): Disallow assigning a value to a variable that is never read afterwards
+- [no-useless-backreference](../docs/lint/rules/eslint/no-useless-backreference.md): Disallow regular expression backreferences that always match the empty string
+- [no-useless-call](../docs/lint/rules/eslint/no-useless-call.md): Disallow `.call()` and `.apply()` where a normal call does the same
+- [no-useless-catch](../docs/lint/rules/eslint/no-useless-catch.md): Disallow `catch` clauses that only rethrow the error
+- [no-useless-computed-key](../docs/lint/rules/eslint/no-useless-computed-key.md): Disallow brackets around a property key that is a plain string or number
+- [no-useless-concat](../docs/lint/rules/eslint/no-useless-concat.md): Disallow joining two string literals with `+` on the same line
+- [no-useless-constructor](../docs/lint/rules/eslint/no-useless-constructor.md): Disallow constructors that do what the default constructor does
+- [no-useless-escape](../docs/lint/rules/eslint/no-useless-escape.md): Disallow backslashes that do not change the meaning of a string or regular expression
+- [no-useless-rename](../docs/lint/rules/eslint/no-useless-rename.md): Disallow renaming an import, export, or destructured value to the same name
+- [no-useless-return](../docs/lint/rules/eslint/no-useless-return.md): Disallow a `return` without a value where the function ends anyway
+- [no-var](../docs/lint/rules/eslint/no-var.md): Require `let` or `const` instead of `var`
+- [no-void](../docs/lint/rules/eslint/no-void.md): Disallow the `void` operator
+- [no-warning-comments](../docs/lint/rules/eslint/no-warning-comments.md): Disallow comments that start with `TODO`, `FIXME`, or another term you choose
+- [no-with](../docs/lint/rules/eslint/no-with.md): Disallow `with` statements
+- [object-shorthand](../docs/lint/rules/eslint/object-shorthand.md): Require or disallow the short forms `{ name }` and `{ save() {} }` in object literals
+- [one-var](../docs/lint/rules/eslint/one-var.md): Require variables to be declared in one statement, or in one statement each
+- [operator-assignment](../docs/lint/rules/eslint/operator-assignment.md): Require or disallow shorthand assignment operators such as `+=`
+- [prefer-arrow-callback](../docs/lint/rules/eslint/prefer-arrow-callback.md): Require arrow functions for callbacks
+- [prefer-const](../docs/lint/rules/eslint/prefer-const.md): Require `const` for variables that are never reassigned
+- [prefer-destructuring](../docs/lint/rules/eslint/prefer-destructuring.md): Require destructuring to read a property or an element into a variable
+- [prefer-exponentiation-operator](../docs/lint/rules/eslint/prefer-exponentiation-operator.md): Require the `**` operator instead of `Math.pow()`
+- [prefer-named-capture-group](../docs/lint/rules/eslint/prefer-named-capture-group.md): Require capture groups in regular expressions to have a name
+- [prefer-numeric-literals](../docs/lint/rules/eslint/prefer-numeric-literals.md): Require binary, octal and hexadecimal literals instead of `parseInt()` on a fixed string
+- [prefer-object-has-own](../docs/lint/rules/eslint/prefer-object-has-own.md): Require `Object.hasOwn()` instead of `Object.prototype.hasOwnProperty.call()`
+- [prefer-object-spread](../docs/lint/rules/eslint/prefer-object-spread.md): Require object spread instead of `Object.assign()` into a new object
+- [prefer-promise-reject-errors](../docs/lint/rules/eslint/prefer-promise-reject-errors.md): Require an `Error` object as the reason of a promise rejection
+- [prefer-reflect](../docs/lint/rules/eslint/prefer-reflect.md): Require `Reflect` methods instead of their older `Object` and `Function` forms (deprecated)
+- [prefer-regex-literals](../docs/lint/rules/eslint/prefer-regex-literals.md): Require regular expression literals instead of `RegExp()` with a fixed pattern
+- [prefer-rest-params](../docs/lint/rules/eslint/prefer-rest-params.md): Require rest parameters instead of `arguments`
+- [prefer-spread](../docs/lint/rules/eslint/prefer-spread.md): Require spread syntax instead of `.apply()` to pass an array as arguments
+- [prefer-template](../docs/lint/rules/eslint/prefer-template.md): Require template literals instead of string concatenation
+- [preserve-caught-error](../docs/lint/rules/eslint/preserve-caught-error.md): Require the caught error as the `cause` of a new error thrown in `catch`
+- [radix](../docs/lint/rules/eslint/radix.md): Require the radix argument of `parseInt()`
+- [require-atomic-updates](../docs/lint/rules/eslint/require-atomic-updates.md): Disallow assignments that use a value read before an `await` or a `yield`
+- [require-await](../docs/lint/rules/eslint/require-await.md): Disallow async functions that never use `await`
+- [require-unicode-regexp](../docs/lint/rules/eslint/require-unicode-regexp.md): Require the `u` or `v` flag on regular expressions
+- [require-yield](../docs/lint/rules/eslint/require-yield.md): Require generator functions to contain `yield`
+- [sort-imports](../docs/lint/rules/eslint/sort-imports.md): Enforce sorted `import` declarations and sorted names inside them
+- [sort-keys](../docs/lint/rules/eslint/sort-keys.md): Require the keys of object literals to be sorted
+- [sort-vars](../docs/lint/rules/eslint/sort-vars.md): Require the variables of one declaration to be sorted
+- [strict](../docs/lint/rules/eslint/strict.md): Require or disallow `"use strict"` directives
+- [symbol-description](../docs/lint/rules/eslint/symbol-description.md): Require a description when creating a `Symbol`
+- [unicode-bom](../docs/lint/rules/eslint/unicode-bom.md): Require or disallow a Unicode byte order mark at the start of a file
+- [use-isnan](../docs/lint/rules/eslint/use-isnan.md): Require `Number.isNaN()` instead of a comparison with `NaN`
+- [valid-typeof](../docs/lint/rules/eslint/valid-typeof.md): Require `typeof` to be compared with a valid type name
+- [vars-on-top](../docs/lint/rules/eslint/vars-on-top.md): Require `var` declarations at the top of their function or file
+- [yoda](../docs/lint/rules/eslint/yoda.md): Require or disallow comparisons with the literal on the left
+- [import/consistent-type-specifier-style](../docs/lint/rules/import/consistent-type-specifier-style.md): Enforce one way to mark type-only imports: `import type { A }` or `import { type A }`
+- [import/default](../docs/lint/rules/import/default.md): Require a default import to match a default export in the imported file
+- [import/dynamic-import-chunkname](../docs/lint/rules/import/dynamic-import-chunkname.md): Require a `webpackChunkName` comment in every dynamic `import()`
+- [import/enforce-node-protocol-usage](../docs/lint/rules/import/enforce-node-protocol-usage.md): Enforce either `node:fs` or `fs` when importing Node.js built-in modules
+- [import/export](../docs/lint/rules/import/export.md): Disallow exporting the same name twice, and `export *` from a file with no named exports
+- [import/exports-last](../docs/lint/rules/import/exports-last.md): Require all exports to come after every other statement in the file
+- [import/extensions](../docs/lint/rules/import/extensions.md): Enforce that import paths always include the file extension, or never do
+- [import/first](../docs/lint/rules/import/first.md): Require all imports to come before every other statement in the file
+- [import/group-exports](../docs/lint/rules/import/group-exports.md): Require all named exports to be in a single `export` declaration
+- [import/imports-first](../docs/lint/rules/import/imports-first.md): Require all imports to come before every other statement (old name of `import/first`) (deprecated)
+- [import/max-dependencies](../docs/lint/rules/import/max-dependencies.md): Enforce a maximum number of modules that a file can import
+- [import/named](../docs/lint/rules/import/named.md): Require each named import to match a named export in the imported file
+- [import/namespace](../docs/lint/rules/import/namespace.md): Require each property read from an `import * as` namespace to be exported by that file
+- [import/newline-after-import](../docs/lint/rules/import/newline-after-import.md): Require an empty line between the last import and the code that follows
+- [import/no-absolute-path](../docs/lint/rules/import/no-absolute-path.md): Disallow importing a module by an absolute file system path
+- [import/no-amd](../docs/lint/rules/import/no-amd.md): Disallow AMD `define()` and `require()` calls
+- [import/no-anonymous-default-export](../docs/lint/rules/import/no-anonymous-default-export.md): Disallow default exports that have no name
+- [import/no-commonjs](../docs/lint/rules/import/no-commonjs.md): Disallow `require()`, `module.exports` and `exports.*` in favor of `import` and `export`
+- [import/no-cycle](../docs/lint/rules/import/no-cycle.md): Disallow importing a module that imports this file back, directly or through other modules
+- [import/no-default-export](../docs/lint/rules/import/no-default-export.md): Disallow default exports
+- [import/no-deprecated](../docs/lint/rules/import/no-deprecated.md): Disallow importing and using names that are marked `@deprecated`
+- [import/no-duplicates](../docs/lint/rules/import/no-duplicates.md): Disallow importing the same module more than once in a file
+- [import/no-dynamic-require](../docs/lint/rules/import/no-dynamic-require.md): Disallow `require()` with an argument that is not a string literal
+- [import/no-empty-named-blocks](../docs/lint/rules/import/no-empty-named-blocks.md): Disallow `import {} from` with nothing between the braces
+- [import/no-extraneous-dependencies](../docs/lint/rules/import/no-extraneous-dependencies.md): Disallow importing a package that `package.json` does not list
+- [import/no-import-module-exports](../docs/lint/rules/import/no-import-module-exports.md): Disallow `import` declarations in a file that exports with `module.exports` or `exports.*`
+- [import/no-internal-modules](../docs/lint/rules/import/no-internal-modules.md): Disallow importing a file from inside another directory or package
+- [import/no-mutable-exports](../docs/lint/rules/import/no-mutable-exports.md): Disallow exporting a variable declared with `let` or `var`
+- [import/no-named-as-default](../docs/lint/rules/import/no-named-as-default.md): Disallow naming a default import after a named export of the same module
+- [import/no-named-as-default-member](../docs/lint/rules/import/no-named-as-default-member.md): Disallow reading a property of a default import that is also a named export of the module
+- [import/no-named-default](../docs/lint/rules/import/no-named-default.md): Disallow `import { default as name }` in favor of `import name`
+- [import/no-named-export](../docs/lint/rules/import/no-named-export.md): Disallow named exports, so that a module only has a default export
+- [import/no-namespace](../docs/lint/rules/import/no-namespace.md): Disallow `import * as name` in favor of named imports
+- [import/no-nodejs-modules](../docs/lint/rules/import/no-nodejs-modules.md): Disallow importing Node.js builtin modules such as `fs` and `path`
+- [import/no-relative-packages](../docs/lint/rules/import/no-relative-packages.md): Disallow relative imports that reach into another package
+- [import/no-relative-parent-imports](../docs/lint/rules/import/no-relative-parent-imports.md): Disallow relative imports from parent directories
+- [import/no-restricted-paths](../docs/lint/rules/import/no-restricted-paths.md): Disallow files in one folder from importing files in another
+- [import/no-self-import](../docs/lint/rules/import/no-self-import.md): Disallow a module from importing itself
+- [import/no-unassigned-import](../docs/lint/rules/import/no-unassigned-import.md): Disallow imports that bind no name
+- [import/no-unresolved](../docs/lint/rules/import/no-unresolved.md): Require every import to point to a file or package that exists
+- [import/no-unused-modules](../docs/lint/rules/import/no-unused-modules.md): Disallow exports that no other file imports, and files that export nothing
+- [import/no-useless-path-segments](../docs/lint/rules/import/no-useless-path-segments.md): Disallow path segments in imports that can be removed
+- [import/no-webpack-loader-syntax](../docs/lint/rules/import/no-webpack-loader-syntax.md): Disallow webpack loader syntax such as `style-loader!./app.css` in imports
+- [import/order](../docs/lint/rules/import/order.md): Enforce a consistent order of imports, by group and optionally by name
+- [import/prefer-default-export](../docs/lint/rules/import/prefer-default-export.md): Require a default export in a file that exports a single name
+- [import/unambiguous](../docs/lint/rules/import/unambiguous.md): Require a module to have an `import` or `export` so it cannot be read as a script
+- [jest/consistent-test-it](../docs/lint/rules/jest/consistent-test-it.md): Enforce one of `test` or `it` for defining tests
+- [jest/expect-expect](../docs/lint/rules/jest/expect-expect.md): Require every test to make at least one assertion
+- [jest/max-expects](../docs/lint/rules/jest/max-expects.md): Enforce a maximum number of `expect()` calls in a test
+- [jest/max-nested-describe](../docs/lint/rules/jest/max-nested-describe.md): Enforce a maximum depth of nested `describe()` calls
+- [jest/no-alias-methods](../docs/lint/rules/jest/no-alias-methods.md): Disallow matcher aliases such as `toBeCalled` in favor of `toHaveBeenCalled`
+- [jest/no-commented-out-tests](../docs/lint/rules/jest/no-commented-out-tests.md): Disallow tests that are inside a comment
+- [jest/no-conditional-expect](../docs/lint/rules/jest/no-conditional-expect.md): Disallow `expect` inside `if`, `catch` and other code that only runs sometimes
+- [jest/no-conditional-in-test](../docs/lint/rules/jest/no-conditional-in-test.md): Disallow `if`, `switch`, `? :`, `&&`, `||` and `??` inside a test
+- [jest/no-confusing-set-timeout](../docs/lint/rules/jest/no-confusing-set-timeout.md): Disallow `jest.setTimeout` inside a block, after a test, or more than once in a file
+- [jest/no-deprecated-functions](../docs/lint/rules/jest/no-deprecated-functions.md): Disallow Jest functions that have been renamed or replaced
+- [jest/no-disabled-tests](../docs/lint/rules/jest/no-disabled-tests.md): Disallow skipped tests such as `test.skip`, `xtest` and `xdescribe`
+- [jest/no-done-callback](../docs/lint/rules/jest/no-done-callback.md): Disallow the `done` callback in tests and hooks in favor of promises
+- [jest/no-duplicate-hooks](../docs/lint/rules/jest/no-duplicate-hooks.md): Disallow using the same hook twice in one `describe` block
+- [jest/no-export](../docs/lint/rules/jest/no-export.md): Disallow exports from a file that has tests
+- [jest/no-focused-tests](../docs/lint/rules/jest/no-focused-tests.md): Disallow `test.only`, `describe.only`, `fit` and `fdescribe`
+- [jest/no-hooks](../docs/lint/rules/jest/no-hooks.md): Disallow `beforeAll`, `beforeEach`, `afterEach` and `afterAll`
+- [jest/no-identical-title](../docs/lint/rules/jest/no-identical-title.md): Disallow two tests or two `describe` blocks with the same title in one block
+- [jest/no-interpolation-in-snapshots](../docs/lint/rules/jest/no-interpolation-in-snapshots.md): Disallow `${}` in inline snapshots
+- [jest/no-jasmine-globals](../docs/lint/rules/jest/no-jasmine-globals.md): Disallow Jasmine globals such as `jasmine.any`, `spyOn`, `fail` and `pending`
+- [jest/no-large-snapshots](../docs/lint/rules/jest/no-large-snapshots.md): Disallow snapshots that are longer than a set number of lines
+- [jest/no-mocks-import](../docs/lint/rules/jest/no-mocks-import.md): Disallow importing from a `__mocks__` directory
+- [jest/no-restricted-jest-methods](../docs/lint/rules/jest/no-restricted-jest-methods.md): Disallow the `jest` methods that you list
+- [jest/no-restricted-matchers](../docs/lint/rules/jest/no-restricted-matchers.md): Disallow the matchers and modifiers you list
+- [jest/no-standalone-expect](../docs/lint/rules/jest/no-standalone-expect.md): Disallow `expect` outside of a `test` or `it` block
+- [jest/no-test-prefixes](../docs/lint/rules/jest/no-test-prefixes.md): Require `.only` and `.skip` instead of the `f` and `x` prefixes
+- [jest/no-test-return-statement](../docs/lint/rules/jest/no-test-return-statement.md): Disallow `return expect(..)` in a test
+- [jest/no-unneeded-async-expect-function](../docs/lint/rules/jest/no-unneeded-async-expect-function.md): Disallow an async function around a single awaited call in `expect`
+- [jest/no-untyped-mock-factory](../docs/lint/rules/jest/no-untyped-mock-factory.md): Require a type parameter on `jest.mock()` and `jest.doMock()` with a factory
+- [jest/padding-around-after-all-blocks](../docs/lint/rules/jest/padding-around-after-all-blocks.md): Require a blank line before each `afterAll` call
+- [jest/padding-around-test-blocks](../docs/lint/rules/jest/padding-around-test-blocks.md): Require a blank line before each `test` and `it` call
+- [jest/prefer-called-with](../docs/lint/rules/jest/prefer-called-with.md): Require `toHaveBeenCalledWith()` instead of `toHaveBeenCalled()`
+- [jest/prefer-comparison-matcher](../docs/lint/rules/jest/prefer-comparison-matcher.md): Require matchers such as `toBeGreaterThan()` instead of comparing inside `expect()`
+- [jest/prefer-each](../docs/lint/rules/jest/prefer-each.md): Require `test.each` and `describe.each` instead of a loop around tests
+- [jest/prefer-ending-with-an-expect](../docs/lint/rules/jest/prefer-ending-with-an-expect.md): Require the last statement of a test to be an assertion
+- [jest/prefer-equality-matcher](../docs/lint/rules/jest/prefer-equality-matcher.md): Require `toBe` or `toEqual` instead of comparing with `===` inside `expect`
+- [jest/prefer-expect-assertions](../docs/lint/rules/jest/prefer-expect-assertions.md): Require `expect.assertions()` or `expect.hasAssertions()` at the start of every test
+- [jest/prefer-expect-resolves](../docs/lint/rules/jest/prefer-expect-resolves.md): Require `await expect(promise).resolves` instead of `expect(await promise)`
+- [jest/prefer-hooks-in-order](../docs/lint/rules/jest/prefer-hooks-in-order.md): Require hooks to be written in the order they run
+- [jest/prefer-hooks-on-top](../docs/lint/rules/jest/prefer-hooks-on-top.md): Require hooks to come before the tests in their block
+- [jest/prefer-importing-jest-globals](../docs/lint/rules/jest/prefer-importing-jest-globals.md): Require `describe`, `test`, `expect` and `jest` to be imported from `@jest/globals`
+- [jest/prefer-jest-mocked](../docs/lint/rules/jest/prefer-jest-mocked.md): Require `jest.mocked(fn)` instead of `fn as jest.Mock`
+- [jest/prefer-lowercase-title](../docs/lint/rules/jest/prefer-lowercase-title.md): Require the titles of tests and `describe` blocks to start with a lowercase letter
+- [jest/prefer-mock-promise-shorthand](../docs/lint/rules/jest/prefer-mock-promise-shorthand.md): Require `mockResolvedValue()` and `mockRejectedValue()` for mocks that return a promise
+- [jest/prefer-mock-return-shorthand](../docs/lint/rules/jest/prefer-mock-return-shorthand.md): Require `mockReturnValue()` for a mock that only returns a value
+- [jest/prefer-snapshot-hint](../docs/lint/rules/jest/prefer-snapshot-hint.md): Require a hint on `toMatchSnapshot()` and `toThrowErrorMatchingSnapshot()`
+- [jest/prefer-spy-on](../docs/lint/rules/jest/prefer-spy-on.md): Require `jest.spyOn()` instead of assigning `jest.fn()` to a property
+- [jest/prefer-strict-equal](../docs/lint/rules/jest/prefer-strict-equal.md): Require `toStrictEqual()` instead of `toEqual()`
+- [jest/prefer-to-be](../docs/lint/rules/jest/prefer-to-be.md): Require `toBe()` for primitive literals, and `toBeNull()`, `toBeUndefined()`, `toBeNaN()`
+- [jest/prefer-to-contain](../docs/lint/rules/jest/prefer-to-contain.md): Require `toContain()` instead of comparing the result of `includes()` with a boolean
+- [jest/prefer-to-have-been-called](../docs/lint/rules/jest/prefer-to-have-been-called.md): Require `not.toHaveBeenCalled()` instead of `toHaveBeenCalledTimes(0)`
+- [jest/prefer-to-have-been-called-times](../docs/lint/rules/jest/prefer-to-have-been-called-times.md): Require `toHaveBeenCalledTimes()` instead of checking the length of `mock.calls`
+- [jest/prefer-to-have-length](../docs/lint/rules/jest/prefer-to-have-length.md): Require `toHaveLength()` instead of comparing the `length` property
+- [jest/prefer-todo](../docs/lint/rules/jest/prefer-todo.md): Require `test.todo` for tests that have no body yet
+- [jest/require-hook](../docs/lint/rules/jest/require-hook.md): Require setup and teardown code to be inside a hook
+- [jest/require-to-throw-message](../docs/lint/rules/jest/require-to-throw-message.md): Require `toThrow()` to say which error it expects
+- [jest/require-top-level-describe](../docs/lint/rules/jest/require-top-level-describe.md): Require tests and hooks to be inside a `describe` block
+- [jest/valid-describe-callback](../docs/lint/rules/jest/valid-describe-callback.md): Require `describe` to get a title and a plain synchronous callback
+- [jest/valid-expect](../docs/lint/rules/jest/valid-expect.md): Require `expect` to get a value, end in a called matcher, and be awaited when it is async
+- [jest/valid-expect-in-promise](../docs/lint/rules/jest/valid-expect-in-promise.md): Require a promise chain that contains `expect` to be awaited or returned from the test
+- [jest/valid-title](../docs/lint/rules/jest/valid-title.md): Require test and `describe` titles to be non-empty strings with no stray spaces or repeated prefix
+- [json/no-duplicate-keys](../docs/lint/rules/json/no-duplicate-keys.md): Disallow duplicate keys in JSON objects
+- [json/no-empty-keys](../docs/lint/rules/json/no-empty-keys.md): Disallow empty keys in JSON objects
+- [json/no-unnormalized-keys](../docs/lint/rules/json/no-unnormalized-keys.md): Disallow JSON keys that are not normalized
+- [json/no-unsafe-values](../docs/lint/rules/json/no-unsafe-values.md): Disallow JSON values that are unsafe for interchange
+- [json/sort-keys](../docs/lint/rules/json/sort-keys.md): Require JSON object keys to be sorted
+- [json/top-level-interop](../docs/lint/rules/json/top-level-interop.md): Require the JSON top-level value to be an array or object
+- [jsx-a11y/alt-text](../docs/lint/rules/jsx-a11y/alt-text.md): Require alternative text on `img`, `area`, `object` and `input type="image"`
+- [jsx-a11y/anchor-ambiguous-text](../docs/lint/rules/jsx-a11y/anchor-ambiguous-text.md): Disallow link text such as "click here" that says nothing about the target
+- [jsx-a11y/anchor-has-content](../docs/lint/rules/jsx-a11y/anchor-has-content.md): Require links to have content that a screen reader can read
+- [jsx-a11y/anchor-is-valid](../docs/lint/rules/jsx-a11y/anchor-is-valid.md): Require links to have a real `href`, and buttons to be `button` elements
+- [jsx-a11y/aria-activedescendant-has-tabindex](../docs/lint/rules/jsx-a11y/aria-activedescendant-has-tabindex.md): Require elements with `aria-activedescendant` to be focusable
+- [jsx-a11y/aria-props](../docs/lint/rules/jsx-a11y/aria-props.md): Disallow `aria-*` attributes that do not exist
+- [jsx-a11y/aria-proptypes](../docs/lint/rules/jsx-a11y/aria-proptypes.md): Require `aria-*` attributes to have a value of the right kind
+- [jsx-a11y/aria-role](../docs/lint/rules/jsx-a11y/aria-role.md): Require `role` to be a real ARIA role that is not abstract
+- [jsx-a11y/aria-unsupported-elements](../docs/lint/rules/jsx-a11y/aria-unsupported-elements.md): Disallow `role` and `aria-*` attributes on elements that do not support them
+- [jsx-a11y/autocomplete-valid](../docs/lint/rules/jsx-a11y/autocomplete-valid.md): Require `autoComplete` on an `input` to be a value that browsers know
+- [jsx-a11y/click-events-have-key-events](../docs/lint/rules/jsx-a11y/click-events-have-key-events.md): Require a keyboard handler next to `onClick` on elements that are not controls
+- [jsx-a11y/control-has-associated-label](../docs/lint/rules/jsx-a11y/control-has-associated-label.md): Require buttons, links and other controls to have a text label
+- [jsx-a11y/heading-has-content](../docs/lint/rules/jsx-a11y/heading-has-content.md): Require headings to have content that a screen reader can read
+- [jsx-a11y/html-has-lang](../docs/lint/rules/jsx-a11y/html-has-lang.md): Require a `lang` attribute on the `html` element
+- [jsx-a11y/iframe-has-title](../docs/lint/rules/jsx-a11y/iframe-has-title.md): Require a `title` on `iframe` elements
+- [jsx-a11y/img-redundant-alt](../docs/lint/rules/jsx-a11y/img-redundant-alt.md): Disallow the words "image", "photo" and "picture" in `alt` text
+- [jsx-a11y/interactive-supports-focus](../docs/lint/rules/jsx-a11y/interactive-supports-focus.md): Require elements with an interactive role and an event handler to be focusable
+- [jsx-a11y/label-has-associated-control](../docs/lint/rules/jsx-a11y/label-has-associated-control.md): Require every `<label>` to have text and a form control it belongs to
+- [jsx-a11y/lang](../docs/lint/rules/jsx-a11y/lang.md): Require the `lang` attribute of `<html>` to be a valid language tag
+- [jsx-a11y/media-has-caption](../docs/lint/rules/jsx-a11y/media-has-caption.md): Require `<audio>` and `<video>` to have a `<track>` with captions
+- [jsx-a11y/mouse-events-have-key-events](../docs/lint/rules/jsx-a11y/mouse-events-have-key-events.md): Require `onFocus` with `onMouseOver` and `onBlur` with `onMouseOut`
+- [jsx-a11y/no-access-key](../docs/lint/rules/jsx-a11y/no-access-key.md): Disallow the `accessKey` attribute
+- [jsx-a11y/no-aria-hidden-on-focusable](../docs/lint/rules/jsx-a11y/no-aria-hidden-on-focusable.md): Disallow `aria-hidden="true"` on elements that can receive focus
+- [jsx-a11y/no-autofocus](../docs/lint/rules/jsx-a11y/no-autofocus.md): Disallow the `autoFocus` attribute
+- [jsx-a11y/no-distracting-elements](../docs/lint/rules/jsx-a11y/no-distracting-elements.md): Disallow `<marquee>` and `<blink>`
+- [jsx-a11y/no-interactive-element-to-noninteractive-role](../docs/lint/rules/jsx-a11y/no-interactive-element-to-noninteractive-role.md): Disallow non-interactive ARIA roles on interactive elements
+- [jsx-a11y/no-noninteractive-element-interactions](../docs/lint/rules/jsx-a11y/no-noninteractive-element-interactions.md): Disallow mouse and keyboard handlers on non-interactive elements
+- [jsx-a11y/no-noninteractive-element-to-interactive-role](../docs/lint/rules/jsx-a11y/no-noninteractive-element-to-interactive-role.md): Disallow interactive ARIA roles on non-interactive elements
+- [jsx-a11y/no-noninteractive-tabindex](../docs/lint/rules/jsx-a11y/no-noninteractive-tabindex.md): Disallow `tabIndex` of 0 or more on non-interactive elements
+- [jsx-a11y/no-redundant-roles](../docs/lint/rules/jsx-a11y/no-redundant-roles.md): Disallow a `role` that the element already has
+- [jsx-a11y/no-static-element-interactions](../docs/lint/rules/jsx-a11y/no-static-element-interactions.md): Require a `role` on `<div>`, `<span>` and similar elements that have event handlers
+- [jsx-a11y/prefer-tag-over-role](../docs/lint/rules/jsx-a11y/prefer-tag-over-role.md): Require the HTML element instead of a `role` that imitates it
+- [jsx-a11y/role-has-required-aria-props](../docs/lint/rules/jsx-a11y/role-has-required-aria-props.md): Require the `aria-*` attributes that an element's `role` needs
+- [jsx-a11y/role-supports-aria-props](../docs/lint/rules/jsx-a11y/role-supports-aria-props.md): Disallow `aria-*` attributes that the element's role does not support
+- [jsx-a11y/scope](../docs/lint/rules/jsx-a11y/scope.md): Disallow the `scope` attribute on elements other than `<th>`
+- [jsx-a11y/tabindex-no-positive](../docs/lint/rules/jsx-a11y/tabindex-no-positive.md): Disallow `tabIndex` values greater than 0
+- [markdown/fenced-code-language](../docs/lint/rules/markdown/fenced-code-language.md): Require languages for fenced code blocks
+- [markdown/fenced-code-meta](../docs/lint/rules/markdown/fenced-code-meta.md): Require or disallow metadata for fenced code blocks
+- [markdown/heading-increment](../docs/lint/rules/markdown/heading-increment.md): Enforce heading levels increment by one
+- [markdown/no-bare-urls](../docs/lint/rules/markdown/no-bare-urls.md): Disallow bare URLs
+- [markdown/no-duplicate-definitions](../docs/lint/rules/markdown/no-duplicate-definitions.md): Disallow duplicate definitions
+- [markdown/no-duplicate-headings](../docs/lint/rules/markdown/no-duplicate-headings.md): Disallow duplicate headings in the same document
+- [markdown/no-empty-definitions](../docs/lint/rules/markdown/no-empty-definitions.md): Disallow empty definitions
+- [markdown/no-empty-images](../docs/lint/rules/markdown/no-empty-images.md): Disallow empty images
+- [markdown/no-empty-links](../docs/lint/rules/markdown/no-empty-links.md): Disallow empty links
+- [markdown/no-html](../docs/lint/rules/markdown/no-html.md): Disallow HTML tags
+- [markdown/no-invalid-label-refs](../docs/lint/rules/markdown/no-invalid-label-refs.md): Disallow invalid label references
+- [markdown/no-missing-atx-heading-space](../docs/lint/rules/markdown/no-missing-atx-heading-space.md): Disallow headings without a space after the hash characters
+- [markdown/no-missing-label-refs](../docs/lint/rules/markdown/no-missing-label-refs.md): Disallow missing label references
+- [markdown/no-missing-link-fragments](../docs/lint/rules/markdown/no-missing-link-fragments.md): Disallow link fragments that do not reference valid headings
+- [markdown/no-multiple-h1](../docs/lint/rules/markdown/no-multiple-h1.md): Disallow multiple H1 headings in the same document
+- [markdown/no-reference-like-urls](../docs/lint/rules/markdown/no-reference-like-urls.md): Disallow URLs that match defined reference identifiers
+- [markdown/no-reversed-media-syntax](../docs/lint/rules/markdown/no-reversed-media-syntax.md): Disallow reversed link and image syntax
+- [markdown/no-space-in-emphasis](../docs/lint/rules/markdown/no-space-in-emphasis.md): Disallow spaces around emphasis markers
+- [markdown/no-unused-definitions](../docs/lint/rules/markdown/no-unused-definitions.md): Disallow unused definitions
+- [markdown/require-alt-text](../docs/lint/rules/markdown/require-alt-text.md): Require alternative text for images
+- [markdown/table-column-count](../docs/lint/rules/markdown/table-column-count.md): Disallow data rows in a table from having more cells than the header row
+- [@next/next/google-font-display](../docs/lint/rules/nextjs/google-font-display.md): Require a `display` parameter other than `auto`, `block` or `fallback` on Google Fonts URLs
+- [@next/next/google-font-preconnect](../docs/lint/rules/nextjs/google-font-preconnect.md): Require `rel="preconnect"` on `<link>` elements that point to `fonts.gstatic.com`
+- [@next/next/inline-script-id](../docs/lint/rules/nextjs/inline-script-id.md): Require an `id` on `next/script` components that have inline content
+- [@next/next/next-script-for-ga](../docs/lint/rules/nextjs/next-script-for-ga.md): Require `next/script` instead of `<script>` to load Google Analytics
+- [@next/next/no-assign-module-variable](../docs/lint/rules/nextjs/no-assign-module-variable.md): Disallow declaring a variable named `module`
+- [@next/next/no-async-client-component](../docs/lint/rules/nextjs/no-async-client-component.md): Disallow `async` components in files that start with `"use client"`
+- [@next/next/no-before-interactive-script-outside-document](../docs/lint/rules/nextjs/no-before-interactive-script-outside-document.md): Disallow the `beforeInteractive` strategy of `next/script` outside `pages/_document.js`
+- [@next/next/no-css-tags](../docs/lint/rules/nextjs/no-css-tags.md): Disallow `<link rel="stylesheet">` for your own CSS files
+- [@next/next/no-document-import-in-page](../docs/lint/rules/nextjs/no-document-import-in-page.md): Disallow importing `next/document` outside `pages/_document.js`
+- [@next/next/no-duplicate-head](../docs/lint/rules/nextjs/no-duplicate-head.md): Disallow more than one `<Head>` element in a file
+- [@next/next/no-head-element](../docs/lint/rules/nextjs/no-head-element.md): Disallow the `<head>` element in favor of `Head` from `next/head`
+- [@next/next/no-head-import-in-document](../docs/lint/rules/nextjs/no-head-import-in-document.md): Disallow importing `next/head` in `pages/_document.js`
+- [@next/next/no-html-link-for-pages](../docs/lint/rules/nextjs/no-html-link-for-pages.md): Disallow `<a>` elements that link to another page of the app
+- [@next/next/no-img-element](../docs/lint/rules/nextjs/no-img-element.md): Disallow the `<img>` element in favor of `Image` from `next/image`
+- [@next/next/no-page-custom-font](../docs/lint/rules/nextjs/no-page-custom-font.md): Disallow Google Fonts `<link>` elements outside `pages/_document.js`
+- [@next/next/no-script-component-in-head](../docs/lint/rules/nextjs/no-script-component-in-head.md): Disallow `<Script>` as a child of `Head` from `next/head`
+- [@next/next/no-styled-jsx-in-document](../docs/lint/rules/nextjs/no-styled-jsx-in-document.md): Disallow `<style jsx>` in `pages/_document.js`
+- [@next/next/no-sync-scripts](../docs/lint/rules/nextjs/no-sync-scripts.md): Disallow `<script src>` without `async` or `defer`
+- [@next/next/no-title-in-document-head](../docs/lint/rules/nextjs/no-title-in-document-head.md): Disallow `<title>` in the `Head` of `next/document`
+- [@next/next/no-typos](../docs/lint/rules/nextjs/no-typos.md): Disallow misspellings of `getStaticProps`, `getStaticPaths` and `getServerSideProps`
+- [@next/next/no-unwanted-polyfillio](../docs/lint/rules/nextjs/no-unwanted-polyfillio.md): Disallow scripts from polyfill.io, and polyfills that Next.js already ships
+- [n/callback-return](../docs/lint/rules/node/callback-return.md): Require a `return` with every call to a callback
+- [n/exports-style](../docs/lint/rules/node/exports-style.md): Enforce either `module.exports` or `exports` in CommonJS files
+- [n/global-require](../docs/lint/rules/node/global-require.md): Require `require()` calls to be at the top level of the file
+- [n/handle-callback-err](../docs/lint/rules/node/handle-callback-err.md): Require callbacks to use their error parameter
+- [n/no-exports-assign](../docs/lint/rules/node/no-exports-assign.md): Disallow assigning to `exports`
+- [n/no-mixed-requires](../docs/lint/rules/node/no-mixed-requires.md): Disallow `require()` calls mixed with other variables in one declaration
+- [n/no-new-require](../docs/lint/rules/node/no-new-require.md): Disallow `new require()`
+- [n/no-path-concat](../docs/lint/rules/node/no-path-concat.md): Disallow joining `__dirname` and `__filename` to a path with `+` or a template
+- [n/no-process-env](../docs/lint/rules/node/no-process-env.md): Disallow `process.env`
+- [n/no-process-exit](../docs/lint/rules/node/no-process-exit.md): Disallow `process.exit()`
+- [n/no-sync](../docs/lint/rules/node/no-sync.md): Disallow calls to functions with names that end in `Sync`
+- [n/no-top-level-await](../docs/lint/rules/node/no-top-level-await.md): Disallow `await` at the top level of a module
+- [n/no-unsupported-features/es-builtins](../docs/lint/rules/node/no-unsupported-features/es-builtins.md): Disallow JavaScript built-ins that the Node.js versions you support do not have
+- [n/no-unsupported-features/es-syntax](../docs/lint/rules/node/no-unsupported-features/es-syntax.md): Disallow JavaScript syntax that the Node.js versions you support do not have
+- [n/no-unsupported-features/node-builtins](../docs/lint/rules/node/no-unsupported-features/node-builtins.md): Disallow Node.js APIs that the Node.js versions you support do not have
+- [oxc/approx-constant](../docs/lint/rules/oxc/approx-constant.md): Disallow numbers that approximate a constant of the `Math` object
+- [oxc/bad-array-method-on-arguments](../docs/lint/rules/oxc/bad-array-method-on-arguments.md): Disallow calling array methods on the `arguments` object
+- [oxc/bad-bitwise-operator](../docs/lint/rules/oxc/bad-bitwise-operator.md): Disallow `&` and `|` where `&&` and `||` were probably meant
+- [oxc/bad-char-at-comparison](../docs/lint/rules/oxc/bad-char-at-comparison.md): Disallow comparing a single character with a longer string
+- [oxc/bad-comparison-sequence](../docs/lint/rules/oxc/bad-comparison-sequence.md): Disallow chained comparisons such as `a < b < c`
+- [oxc/bad-match-all-arg](../docs/lint/rules/oxc/bad-match-all-arg.md): Require the `g` flag on a regular expression passed to `matchAll()`
+- [oxc/bad-min-max-func](../docs/lint/rules/oxc/bad-min-max-func.md): Disallow `Math.min` and `Math.max` combinations that always give the same result
+- [oxc/bad-object-literal-comparison](../docs/lint/rules/oxc/bad-object-literal-comparison.md): Disallow comparing a value with `{}` or `[]`
+- [oxc/bad-replace-all-arg](../docs/lint/rules/oxc/bad-replace-all-arg.md): Require the `g` flag on a regular expression passed to `replaceAll()`
+- [oxc/branches-sharing-code](../docs/lint/rules/oxc/branches-sharing-code.md): Disallow the same statements at the start or end of every branch of an `if`
+- [oxc/const-comparisons](../docs/lint/rules/oxc/const-comparisons.md): Disallow comparisons that are always true, always false, or repeated
+- [oxc/double-comparisons](../docs/lint/rules/oxc/double-comparisons.md): Disallow two comparisons of the same values that one operator can express
+- [oxc/erasing-op](../docs/lint/rules/oxc/erasing-op.md): Disallow operations with `0` that erase the other operand
+- [oxc/misrefactored-assign-op](../docs/lint/rules/oxc/misrefactored-assign-op.md): Disallow `a += a + b`, where the target is repeated on the right
+- [oxc/missing-throw](../docs/lint/rules/oxc/missing-throw.md): Require `throw` before a `new Error()` that is not used
+- [oxc/no-accumulating-spread](../docs/lint/rules/oxc/no-accumulating-spread.md): Disallow spreading the accumulator in `reduce()` and in loops
+- [oxc/no-async-await](../docs/lint/rules/oxc/no-async-await.md): Disallow `async` functions
+- [oxc/no-async-endpoint-handlers](../docs/lint/rules/oxc/no-async-endpoint-handlers.md): Disallow `async` functions as Express route handlers and middleware
+- [oxc/no-barrel-file](../docs/lint/rules/oxc/no-barrel-file.md): Disallow files that load too many modules through `export *`
+- [oxc/no-const-enum](../docs/lint/rules/oxc/no-const-enum.md): Disallow TypeScript `const enum`
+- [oxc/no-map-spread](../docs/lint/rules/oxc/no-map-spread.md): Disallow object and array spreads in the return value of `map` and `flatMap` callbacks
+- [oxc/no-optional-chaining](../docs/lint/rules/oxc/no-optional-chaining.md): Disallow optional chaining (`?.`)
+- [oxc/no-rest-spread-properties](../docs/lint/rules/oxc/no-rest-spread-properties.md): Disallow `...` in object literals and object destructuring
+- [oxc/no-this-in-exported-function](../docs/lint/rules/oxc/no-this-in-exported-function.md): Disallow `this` in exported functions
+- [oxc/number-arg-out-of-range](../docs/lint/rules/oxc/number-arg-out-of-range.md): Disallow out-of-range arguments to `toString`, `toFixed`, `toExponential`, and `toPrecision`
+- [oxc/only-used-in-recursion](../docs/lint/rules/oxc/only-used-in-recursion.md): Disallow parameters that are only passed on to the function's own recursive calls
+- [oxc/uninvoked-array-callback](../docs/lint/rules/oxc/uninvoked-array-callback.md): Disallow array methods with a callback directly on `new Array(n)`
+- [prettier/prettier](../docs/lint/rules/prettier/prettier.md): Require code to be formatted the way Prettier prints it
+- [promise/always-return](../docs/lint/rules/promise/always-return.md): Require every `then()` callback to return a value or throw
+- [promise/avoid-new](../docs/lint/rules/promise/avoid-new.md): Disallow creating promises with `new Promise()`
+- [promise/catch-or-return](../docs/lint/rules/promise/catch-or-return.md): Require a promise chain to end with `catch()` or to be returned
+- [promise/no-callback-in-promise](../docs/lint/rules/promise/no-callback-in-promise.md): Disallow calling a callback inside `then()` or `catch()`
+- [promise/no-multiple-resolved](../docs/lint/rules/promise/no-multiple-resolved.md): Disallow paths that call `resolve` or `reject` more than once in a `new Promise()` executor
+- [promise/no-nesting](../docs/lint/rules/promise/no-nesting.md): Disallow `then()` and `catch()` nested inside another `then()` or `catch()`
+- [promise/no-new-statics](../docs/lint/rules/promise/no-new-statics.md): Disallow `new` on static `Promise` methods such as `Promise.all`
+- [promise/no-promise-in-callback](../docs/lint/rules/promise/no-promise-in-callback.md): Disallow promises inside error-first callbacks
+- [promise/no-return-in-finally](../docs/lint/rules/promise/no-return-in-finally.md): Disallow `return` in a `finally()` callback
+- [promise/no-return-wrap](../docs/lint/rules/promise/no-return-wrap.md): Disallow returning `Promise.resolve()` or `Promise.reject()` from a promise callback
+- [promise/param-names](../docs/lint/rules/promise/param-names.md): Require the parameters of a `new Promise()` executor to be named `resolve` and `reject`
+- [promise/prefer-await-to-callbacks](../docs/lint/rules/promise/prefer-await-to-callbacks.md): Require `async`/`await` instead of error-first callbacks
+- [promise/prefer-await-to-then](../docs/lint/rules/promise/prefer-await-to-then.md): Require `await` instead of `then()`, `catch()` and `finally()`
+- [promise/prefer-catch](../docs/lint/rules/promise/prefer-catch.md): Require `catch()` instead of a second argument to `then()`
+- [promise/spec-only](../docs/lint/rules/promise/spec-only.md): Disallow `Promise` static methods that are not part of the language
+- [promise/valid-params](../docs/lint/rules/promise/valid-params.md): Require the right number of arguments for `Promise` methods
+- [react-perf/jsx-no-jsx-as-prop](../docs/lint/rules/react-perf/jsx-no-jsx-as-prop.md): Disallow JSX elements created during render as the value of a JSX prop
+- [react-perf/jsx-no-new-array-as-prop](../docs/lint/rules/react-perf/jsx-no-new-array-as-prop.md): Disallow arrays created during render as the value of a JSX prop
+- [react-perf/jsx-no-new-function-as-prop](../docs/lint/rules/react-perf/jsx-no-new-function-as-prop.md): Disallow functions created during render as the value of a JSX prop
+- [react-perf/jsx-no-new-object-as-prop](../docs/lint/rules/react-perf/jsx-no-new-object-as-prop.md): Disallow objects created during render as the value of a JSX prop
+- [react/boolean-prop-naming](../docs/lint/rules/react/boolean-prop-naming.md): Enforce a naming pattern such as `isOpen` or `hasIcon` for boolean props
+- [react/button-has-type](../docs/lint/rules/react/button-has-type.md): Require an explicit, valid `type` on every `button` element
+- [react-hooks/capitalized-calls](../docs/lint/rules/react/capitalized-calls.md): Disallow calling a function with a capitalized name from a component or a hook
+- [react/checked-requires-onchange-or-readonly](../docs/lint/rules/react/checked-requires-onchange-or-readonly.md): Require `onChange` or `readOnly` on an `input` that has `checked`
+- [react-hooks/component-hook-factories](../docs/lint/rules/react/component-hook-factories.md): Deprecated: reports nothing, and is kept so that older configs still load (deprecated)
+- [react-hooks/config](../docs/lint/rules/react/config.md): Report an invalid configuration of the React Compiler
+- [react/default-props-match-prop-types](../docs/lint/rules/react/default-props-match-prop-types.md): Require every entry of `defaultProps` to have a prop type that is not required
+- [react/destructuring-assignment](../docs/lint/rules/react/destructuring-assignment.md): Enforce one style for reading `props`, `state`, and `context`: destructured or not
+- [react/display-name](../docs/lint/rules/react/display-name.md): Require every component to have a name that React can show
+- [react-hooks/error-boundaries](../docs/lint/rules/react/error-boundaries.md): Disallow JSX inside a `try` block, where `catch` cannot see rendering errors
+- [react-hooks/exhaustive-deps](../docs/lint/rules/react/exhaustive-deps.md): Require the dependency array of a hook to list every value its callback reads
+- [react-hooks/exhaustive-effect-dependencies](../docs/lint/rules/react/exhaustive-effect-dependencies.md): Require the dependency array of an effect to match what the effect reads
+- [react-hooks/fbt](../docs/lint/rules/react/fbt.md): Reserved for problems with `fbt` translations in the React Compiler: reports nothing
+- [react/forbid-component-props](../docs/lint/rules/react/forbid-component-props.md): Disallow chosen props, by default `className` and `style`, on components
+- [react/forbid-dom-props](../docs/lint/rules/react/forbid-dom-props.md): Disallow the props you choose on DOM elements such as `div`
+- [react/forbid-elements](../docs/lint/rules/react/forbid-elements.md): Disallow the elements and components you choose
+- [react/forbid-foreign-prop-types](../docs/lint/rules/react/forbid-foreign-prop-types.md): Disallow reading the `propTypes` of another component
+- [react/forbid-prop-types](../docs/lint/rules/react/forbid-prop-types.md): Disallow vague prop types such as `any`, `array`, and `object`
+- [react/forward-ref-uses-ref](../docs/lint/rules/react/forward-ref-uses-ref.md): Require a component wrapped in `forwardRef` to take a `ref` parameter
+- [react/function-component-definition](../docs/lint/rules/react/function-component-definition.md): Enforce one way to write function components: declaration, expression, or arrow function
+- [react-hooks/gating](../docs/lint/rules/react/gating.md): Validate the directive that puts a compiled component behind a feature flag
+- [react-hooks/globals](../docs/lint/rules/react/globals.md): Disallow reassigning variables declared outside a component or hook during render
+- [react/hook-use-state](../docs/lint/rules/react/hook-use-state.md): Require `useState` to be destructured into a `[value, setValue]` pair
+- [react-hooks/hooks](../docs/lint/rules/react/hooks.md): Require hooks to be called at the top level of a component or hook, never conditionally
+- [react/iframe-missing-sandbox](../docs/lint/rules/react/iframe-missing-sandbox.md): Require a valid `sandbox` attribute on `iframe` elements
+- [react-hooks/immutability](../docs/lint/rules/react/immutability.md): Disallow modifying props, state, and other values that React expects to stay unchanged
+- [react-hooks/incompatible-library](../docs/lint/rules/react/incompatible-library.md): Report calls to library APIs that the React Compiler cannot memoize safely
+- [react-hooks/invariant](../docs/lint/rules/react/invariant.md): Report code that makes the React Compiler fail one of its internal checks
+- [react/jsx-boolean-value](../docs/lint/rules/react/jsx-boolean-value.md): Enforce one way to write boolean attributes in JSX: `disabled` or `disabled={true}`
+- [react/jsx-child-element-spacing](../docs/lint/rules/react/jsx-child-element-spacing.md): Disallow a line break between text and an inline element in JSX, where a space may be lost
+- [react/jsx-closing-bracket-location](../docs/lint/rules/react/jsx-closing-bracket-location.md): Enforce where the closing bracket of a multiline JSX tag goes
+- [react/jsx-closing-tag-location](../docs/lint/rules/react/jsx-closing-tag-location.md): Enforce that the closing tag of a multiline JSX element lines up with its opening tag
+- [react/jsx-curly-brace-presence](../docs/lint/rules/react/jsx-curly-brace-presence.md): Disallow curly braces around plain strings in JSX, or require them
+- [react/jsx-curly-newline](../docs/lint/rules/react/jsx-curly-newline.md): Enforce consistent line breaks inside the curly braces of JSX expressions
+- [react/jsx-curly-spacing](../docs/lint/rules/react/jsx-curly-spacing.md): Enforce or disallow spaces inside the curly braces of JSX attributes and children
+- [react/jsx-equals-spacing](../docs/lint/rules/react/jsx-equals-spacing.md): Enforce or disallow spaces around the `=` of JSX attributes
+- [react/jsx-filename-extension](../docs/lint/rules/react/jsx-filename-extension.md): Restrict the file extensions that may contain JSX
+- [react/jsx-first-prop-new-line](../docs/lint/rules/react/jsx-first-prop-new-line.md): Enforce the position of the first prop of a JSX element
+- [react/jsx-fragments](../docs/lint/rules/react/jsx-fragments.md): Enforce `<>` or `<React.Fragment>` for React fragments
+- [react/jsx-handler-names](../docs/lint/rules/react/jsx-handler-names.md): Enforce naming conventions for event handlers and the props they are passed to
+- [react/jsx-indent](../docs/lint/rules/react/jsx-indent.md): Enforce consistent indentation of JSX elements and their children
+- [react/jsx-indent-props](../docs/lint/rules/react/jsx-indent-props.md): Enforce consistent indentation of JSX props
+- [react/jsx-key](../docs/lint/rules/react/jsx-key.md): Require a `key` prop on elements in arrays and iterators
+- [react/jsx-max-depth](../docs/lint/rules/react/jsx-max-depth.md): Enforce a maximum depth of nested JSX elements
+- [react/jsx-max-props-per-line](../docs/lint/rules/react/jsx-max-props-per-line.md): Enforce a maximum number of props on one line of a JSX tag
+- [react/jsx-newline](../docs/lint/rules/react/jsx-newline.md): Require or disallow an empty line between JSX elements and expressions
+- [react/jsx-no-bind](../docs/lint/rules/react/jsx-no-bind.md): Disallow `.bind()` and functions created during render as JSX props
+- [react/jsx-no-comment-textnodes](../docs/lint/rules/react/jsx-no-comment-textnodes.md): Disallow `//` and `/* */` comments written as text between JSX tags
+- [react/jsx-no-constructed-context-values](../docs/lint/rules/react/jsx-no-constructed-context-values.md): Disallow context provider values that are created anew on every render
+- [react/jsx-no-duplicate-props](../docs/lint/rules/react/jsx-no-duplicate-props.md): Disallow the same prop twice on one JSX element
+- [react/jsx-no-leaked-render](../docs/lint/rules/react/jsx-no-leaked-render.md): Disallow `&&` conditions in JSX that can render `0` or `NaN`
+- [react/jsx-no-literals](../docs/lint/rules/react/jsx-no-literals.md): Disallow text written directly in JSX
+- [react/jsx-no-script-url](../docs/lint/rules/react/jsx-no-script-url.md): Disallow `javascript:` URLs in links
+- [react/jsx-no-target-blank](../docs/lint/rules/react/jsx-no-target-blank.md): Require `rel="noreferrer"` on links that open in a new tab
+- [react/jsx-no-undef](../docs/lint/rules/react/jsx-no-undef.md): Disallow components in JSX that are not declared or imported
+- [react/jsx-no-useless-fragment](../docs/lint/rules/react/jsx-no-useless-fragment.md): Disallow fragments that wrap a single child or sit directly in an HTML element
+- [react/jsx-one-expression-per-line](../docs/lint/rules/react/jsx-one-expression-per-line.md): Require each child of a JSX element to be on its own line
+- [react/jsx-pascal-case](../docs/lint/rules/react/jsx-pascal-case.md): Require component names in JSX to be in PascalCase
+- [react/jsx-props-no-multi-spaces](../docs/lint/rules/react/jsx-props-no-multi-spaces.md): Disallow more than one space, or an empty line, between JSX props
+- [react/jsx-props-no-spread-multi](../docs/lint/rules/react/jsx-props-no-spread-multi.md): Disallow spreading the same variable twice in one JSX element
+- [react/jsx-props-no-spreading](../docs/lint/rules/react/jsx-props-no-spreading.md): Disallow `{...props}` in JSX
+- [react/jsx-sort-default-props](../docs/lint/rules/react/jsx-sort-default-props.md): Require the keys of `defaultProps` to be sorted alphabetically (deprecated)
+- [react/jsx-sort-props](../docs/lint/rules/react/jsx-sort-props.md): Require JSX props to be sorted alphabetically
+- [react/jsx-tag-spacing](../docs/lint/rules/react/jsx-tag-spacing.md): Enforce spacing around the `<`, `/` and `>` of JSX tags
+- [react/jsx-uses-react](../docs/lint/rules/react/jsx-uses-react.md): Count `React` as used in files that contain JSX
+- [react/jsx-uses-vars](../docs/lint/rules/react/jsx-uses-vars.md): Count a variable as used when it is the name of a JSX tag
+- [react/jsx-wrap-multilines](../docs/lint/rules/react/jsx-wrap-multilines.md): Require parentheses around JSX that spans several lines
+- [react-hooks/memo-dependencies](../docs/lint/rules/react/memo-dependencies.md): Require the dependency list of `useMemo` and `useCallback` to match what the callback reads
+- [react-hooks/memoized-effect-dependencies](../docs/lint/rules/react/memoized-effect-dependencies.md): Require the dependencies of an effect to be memoized
+- [react/no-access-state-in-setstate](../docs/lint/rules/react/no-access-state-in-setstate.md): Disallow reading `this.state` in the argument of `this.setState()`
+- [react/no-adjacent-inline-elements](../docs/lint/rules/react/no-adjacent-inline-elements.md): Disallow inline elements that touch each other without whitespace between them
+- [react/no-array-index-key](../docs/lint/rules/react/no-array-index-key.md): Disallow the index of an array item as its `key`
+- [react/no-arrow-function-lifecycle](../docs/lint/rules/react/no-arrow-function-lifecycle.md): Disallow arrow functions in class fields as React lifecycle methods
+- [react/no-children-prop](../docs/lint/rules/react/no-children-prop.md): Disallow passing `children` as a prop
+- [react/no-clone-element](../docs/lint/rules/react/no-clone-element.md): Disallow `React.cloneElement`
+- [react/no-danger](../docs/lint/rules/react/no-danger.md): Disallow the `dangerouslySetInnerHTML` prop
+- [react/no-danger-with-children](../docs/lint/rules/react/no-danger-with-children.md): Disallow `dangerouslySetInnerHTML` on an element that also has children
+- [react/no-deprecated](../docs/lint/rules/react/no-deprecated.md): Disallow React APIs that are deprecated
+- [react-hooks/no-deriving-state-in-effects](../docs/lint/rules/react/no-deriving-state-in-effects.md): Disallow effects that only compute state from props or other state
+- [react/no-did-mount-set-state](../docs/lint/rules/react/no-did-mount-set-state.md): Disallow `this.setState()` in `componentDidMount`
+- [react/no-did-update-set-state](../docs/lint/rules/react/no-did-update-set-state.md): Disallow `this.setState()` in `componentDidUpdate`
+- [react/no-direct-mutation-state](../docs/lint/rules/react/no-direct-mutation-state.md): Disallow assigning to `this.state` outside of the constructor
+- [react/no-find-dom-node](../docs/lint/rules/react/no-find-dom-node.md): Disallow `findDOMNode`
+- [react/no-invalid-html-attribute](../docs/lint/rules/react/no-invalid-html-attribute.md): Disallow values of the `rel` attribute that HTML does not define
+- [react/no-is-mounted](../docs/lint/rules/react/no-is-mounted.md): Disallow `this.isMounted()`
+- [react/no-multi-comp](../docs/lint/rules/react/no-multi-comp.md): Disallow more than one React component in a file
+- [react/no-namespace](../docs/lint/rules/react/no-namespace.md): Disallow namespaced element names such as `<svg:circle>`
+- [react/no-object-type-as-default-prop](../docs/lint/rules/react/no-object-type-as-default-prop.md): Disallow objects, arrays, and functions as default values of destructured props
+- [react/no-react-children](../docs/lint/rules/react/no-react-children.md): Disallow the `React.Children` methods
+- [react/no-redundant-should-component-update](../docs/lint/rules/react/no-redundant-should-component-update.md): Disallow `shouldComponentUpdate` in a class that extends `React.PureComponent`
+- [react/no-render-return-value](../docs/lint/rules/react/no-render-return-value.md): Disallow using the return value of `ReactDOM.render`
+- [react/no-set-state](../docs/lint/rules/react/no-set-state.md): Disallow `this.setState` in class components
+- [react/no-string-refs](../docs/lint/rules/react/no-string-refs.md): Disallow strings as the value of the `ref` attribute
+- [react/no-this-in-sfc](../docs/lint/rules/react/no-this-in-sfc.md): Disallow `this` in function components
+- [react/no-typos](../docs/lint/rules/react/no-typos.md): Disallow misspelled lifecycle methods, static properties, and prop types
+- [react/no-unescaped-entities](../docs/lint/rules/react/no-unescaped-entities.md): Disallow `"` and `'` as plain characters in JSX text
+- [react/no-unknown-property](../docs/lint/rules/react/no-unknown-property.md): Disallow attributes on DOM elements that React does not know
+- [react/no-unsafe](../docs/lint/rules/react/no-unsafe.md): Disallow the `UNSAFE_` lifecycle methods of class components
+- [react/no-unstable-nested-components](../docs/lint/rules/react/no-unstable-nested-components.md): Disallow defining a component inside another component
+- [react/no-unused-class-component-methods](../docs/lint/rules/react/no-unused-class-component-methods.md): Disallow methods and properties of a class component that the class never uses
+- [react/no-unused-prop-types](../docs/lint/rules/react/no-unused-prop-types.md): Disallow props that are declared but never used in the component
+- [react/no-unused-state](../docs/lint/rules/react/no-unused-state.md): Disallow fields of a class component's state that are never read
+- [react/no-will-update-set-state](../docs/lint/rules/react/no-will-update-set-state.md): Disallow `this.setState` in `componentWillUpdate`
+- [react/only-export-components](../docs/lint/rules/react/only-export-components.md): Require files with components to export only components, so Fast Refresh works
+- [react/prefer-es6-class](../docs/lint/rules/react/prefer-es6-class.md): Enforce one way to write class components: `class` or `createReactClass`
+- [react/prefer-exact-props](../docs/lint/rules/react/prefer-exact-props.md): Require `propTypes` to be wrapped in a function that rejects unknown props
+- [react/prefer-function-component](../docs/lint/rules/react/prefer-function-component.md): Require function components instead of class components
+- [react/prefer-read-only-props](../docs/lint/rules/react/prefer-read-only-props.md): Require the props in a component's type to be `readonly`
+- [react/prefer-stateless-function](../docs/lint/rules/react/prefer-stateless-function.md): Require class components that only render from props to be functions
+- [react-hooks/preserve-manual-memoization](../docs/lint/rules/react/preserve-manual-memoization.md): Disallow `useMemo` and `useCallback` calls that React Compiler cannot keep memoized
+- [react/prop-types](../docs/lint/rules/react/prop-types.md): Require every prop that a component uses to be declared
+- [react-hooks/purity](../docs/lint/rules/react/purity.md): Disallow calls such as `Math.random()` and `Date.now()` while a component renders
+- [react/react-in-jsx-scope](../docs/lint/rules/react/react-in-jsx-scope.md): Require `React` to be in scope in files that use JSX
+- [react-hooks/refs](../docs/lint/rules/react/refs.md): Disallow reading or writing `ref.current` while a component renders
+- [react/require-default-props](../docs/lint/rules/react/require-default-props.md): Require a default value for every prop that is not required
+- [react/require-optimization](../docs/lint/rules/react/require-optimization.md): Require class components to define `shouldComponentUpdate` or extend `PureComponent`
+- [react/require-render-return](../docs/lint/rules/react/require-render-return.md): Require the `render` method of a class component to return something
+- [react-hooks/rule-suppression](../docs/lint/rules/react/rule-suppression.md): Disallow comments that turn off `rules-of-hooks` or `exhaustive-deps`
+- [react-hooks/rules-of-hooks](../docs/lint/rules/react/rules-of-hooks.md): Require hooks to be called at the top level of a component or a custom hook
+- [react/self-closing-comp](../docs/lint/rules/react/self-closing-comp.md): Require elements without children to be self-closing
+- [react-hooks/set-state-in-effect](../docs/lint/rules/react/set-state-in-effect.md): Disallow calling a state setter directly in the body of an effect
+- [react-hooks/set-state-in-render](../docs/lint/rules/react/set-state-in-render.md): Disallow calling a state setter unconditionally while a component renders
+- [react/sort-comp](../docs/lint/rules/react/sort-comp.md): Enforce the order of methods and properties in a class component
+- [react/sort-default-props](../docs/lint/rules/react/sort-default-props.md): Require the keys of `defaultProps` to be sorted alphabetically
+- [react/sort-prop-types](../docs/lint/rules/react/sort-prop-types.md): Require the keys of `propTypes` to be sorted alphabetically
+- [react/state-in-constructor](../docs/lint/rules/react/state-in-constructor.md): Enforce where a class component sets its initial state: in the constructor or in a class field
+- [react-hooks/static-components](../docs/lint/rules/react/static-components.md): Disallow components that are created while another component renders
+- [react/static-property-placement](../docs/lint/rules/react/static-property-placement.md): Enforce where a class component declares `propTypes`, `defaultProps` and other static properties
+- [react/style-prop-object](../docs/lint/rules/react/style-prop-object.md): Require the value of the `style` prop to be an object
+- [react-hooks/syntax](../docs/lint/rules/react/syntax.md): Disallow invalid JavaScript in components and hooks, such as assigning to a `const`
+- [react-hooks/todo](../docs/lint/rules/react/todo.md): Report valid syntax that the React Compiler does not support yet
+- [react-hooks/unsupported-syntax](../docs/lint/rules/react/unsupported-syntax.md): Disallow syntax that the React Compiler cannot compile, such as `eval()`
+- [react-hooks/use-memo](../docs/lint/rules/react/use-memo.md): Require `useMemo()` callbacks to take no parameters, be synchronous, and not reassign outer variables
+- [react/void-dom-elements-no-children](../docs/lint/rules/react/void-dom-elements-no-children.md): Disallow children on void DOM elements such as `<img />` and `<br />`
+- [react-hooks/void-use-memo](../docs/lint/rules/react/void-use-memo.md): Require `useMemo()` callbacks to return a value, and the value to be used
+- [@typescript-eslint/adjacent-overload-signatures](../docs/lint/rules/typescript/adjacent-overload-signatures.md): Require the overloads of a function to be next to each other
+- [@typescript-eslint/array-type](../docs/lint/rules/typescript/array-type.md): Require either `T[]` or `Array<T>` for array types, consistently
+- [@typescript-eslint/await-thenable](../docs/lint/rules/typescript/await-thenable.md): Disallow `await` on a value that is not a promise
+- [@typescript-eslint/ban-ts-comment](../docs/lint/rules/typescript/ban-ts-comment.md): Disallow `@ts-ignore` and `@ts-nocheck`, and require a reason after `@ts-expect-error`
+- [@typescript-eslint/ban-tslint-comment](../docs/lint/rules/typescript/ban-tslint-comment.md): Disallow `// tslint:disable` and `// tslint:enable` comments
+- [@typescript-eslint/ban-types](../docs/lint/rules/typescript/ban-types.md): Disallow `String`, `Number`, `Object`, `Function`, `{}` and similar types
+- [@typescript-eslint/class-literal-property-style](../docs/lint/rules/typescript/class-literal-property-style.md): Require constants on a class to be all `readonly` fields or all getters
+- [@typescript-eslint/class-methods-use-this](../docs/lint/rules/typescript/class-methods-use-this.md): Require class methods to use `this`
+- [@typescript-eslint/consistent-generic-constructors](../docs/lint/rules/typescript/consistent-generic-constructors.md): Require type arguments on the constructor call or on the type annotation, consistently
+- [@typescript-eslint/consistent-indexed-object-style](../docs/lint/rules/typescript/consistent-indexed-object-style.md): Require either `Record<K, V>` or an index signature, consistently
+- [@typescript-eslint/consistent-return](../docs/lint/rules/typescript/consistent-return.md): Require every `return` in a function to return a value, or none of them
+- [@typescript-eslint/consistent-type-assertions](../docs/lint/rules/typescript/consistent-type-assertions.md): Require one style of type assertion: `value as T`, `<T>value`, or none
+- [@typescript-eslint/consistent-type-definitions](../docs/lint/rules/typescript/consistent-type-definitions.md): Require either `interface` or `type` for object types, consistently
+- [@typescript-eslint/consistent-type-exports](../docs/lint/rules/typescript/consistent-type-exports.md): Require `export type` for exports that are only types
+- [@typescript-eslint/consistent-type-imports](../docs/lint/rules/typescript/consistent-type-imports.md): Require `import type` for imports that are only used as types
+- [@typescript-eslint/default-param-last](../docs/lint/rules/typescript/default-param-last.md): Require parameters with a default value, and optional parameters, to come last
+- [@typescript-eslint/dot-notation](../docs/lint/rules/typescript/dot-notation.md): Require `user.name` instead of `user["name"]`
+- [@typescript-eslint/explicit-function-return-type](../docs/lint/rules/typescript/explicit-function-return-type.md): Require a return type on functions and class methods
+- [@typescript-eslint/explicit-member-accessibility](../docs/lint/rules/typescript/explicit-member-accessibility.md): Require `public`, `private` or `protected` on class members
+- [@typescript-eslint/explicit-module-boundary-types](../docs/lint/rules/typescript/explicit-module-boundary-types.md): Require parameter and return types on exported functions and the methods of exported classes
+- [@typescript-eslint/init-declarations](../docs/lint/rules/typescript/init-declarations.md): Require or disallow a value in variable declarations
+- [@typescript-eslint/max-params](../docs/lint/rules/typescript/max-params.md): Enforce a maximum number of parameters in function definitions
+- [@typescript-eslint/member-ordering](../docs/lint/rules/typescript/member-ordering.md): Require a consistent order for the members of classes, interfaces and type literals
+- [@typescript-eslint/method-signature-style](../docs/lint/rules/typescript/method-signature-style.md): Enforce one way to write a method in an interface or type literal
+- [@typescript-eslint/naming-convention](../docs/lint/rules/typescript/naming-convention.md): Enforce naming conventions for variables, functions, types, members and imports
+- [@typescript-eslint/no-array-constructor](../docs/lint/rules/typescript/no-array-constructor.md): Disallow `Array()` and `new Array()` in favor of array literals
+- [@typescript-eslint/no-array-delete](../docs/lint/rules/typescript/no-array-delete.md): Disallow `delete` on an element of an array
+- [@typescript-eslint/no-base-to-string](../docs/lint/rules/typescript/no-base-to-string.md): Disallow turning an object into a string when the result is `[object Object]`
+- [@typescript-eslint/no-confusing-non-null-assertion](../docs/lint/rules/typescript/no-confusing-non-null-assertion.md): Disallow a non-null assertion `!` right before `=`, `==`, `===`, `in` or `instanceof`
+- [@typescript-eslint/no-confusing-void-expression](../docs/lint/rules/typescript/no-confusing-void-expression.md): Require expressions of type `void` to stand alone as statements
+- [@typescript-eslint/no-deprecated](../docs/lint/rules/typescript/no-deprecated.md): Disallow using code marked as `@deprecated`
+- [@typescript-eslint/no-dupe-class-members](../docs/lint/rules/typescript/no-dupe-class-members.md): Disallow two class members with the same name
+- [@typescript-eslint/no-duplicate-enum-values](../docs/lint/rules/typescript/no-duplicate-enum-values.md): Disallow two enum members with the same value
+- [@typescript-eslint/no-duplicate-type-constituents](../docs/lint/rules/typescript/no-duplicate-type-constituents.md): Disallow the same type twice in a union or intersection
+- [@typescript-eslint/no-dynamic-delete](../docs/lint/rules/typescript/no-dynamic-delete.md): Disallow `delete` with a computed property key
+- [@typescript-eslint/no-empty-function](../docs/lint/rules/typescript/no-empty-function.md): Disallow functions with an empty body
+- [@typescript-eslint/no-empty-interface](../docs/lint/rules/typescript/no-empty-interface.md): Disallow interfaces that declare no members (deprecated)
+- [@typescript-eslint/no-empty-object-type](../docs/lint/rules/typescript/no-empty-object-type.md): Disallow the `{}` type and empty interfaces
+- [@typescript-eslint/no-explicit-any](../docs/lint/rules/typescript/no-explicit-any.md): Disallow the `any` type
+- [@typescript-eslint/no-extra-non-null-assertion](../docs/lint/rules/typescript/no-extra-non-null-assertion.md): Disallow a non-null assertion that has no effect
+- [@typescript-eslint/no-extraneous-class](../docs/lint/rules/typescript/no-extraneous-class.md): Disallow classes that are empty, only static, or only a constructor
+- [@typescript-eslint/no-floating-promises](../docs/lint/rules/typescript/no-floating-promises.md): Require promises to be awaited, returned, or handled
+- [@typescript-eslint/no-for-in-array](../docs/lint/rules/typescript/no-for-in-array.md): Disallow `for...in` over an array
+- [@typescript-eslint/no-generated-empty-object-type](../docs/lint/rules/typescript/no-generated-empty-object-type.md): Disallow type operations that produce the `{}` type
+- [@typescript-eslint/no-implied-eval](../docs/lint/rules/typescript/no-implied-eval.md): Disallow passing code as a string to `setTimeout`, `setInterval` and `new Function`
+- [@typescript-eslint/no-import-type-side-effects](../docs/lint/rules/typescript/no-import-type-side-effects.md): Require `import type` when every name in an import is marked `type`
+- [@typescript-eslint/no-inferrable-types](../docs/lint/rules/typescript/no-inferrable-types.md): Disallow type annotations that repeat what the initial value already says
+- [@typescript-eslint/no-invalid-this](../docs/lint/rules/typescript/no-invalid-this.md): Disallow `this` where its value is `undefined`
+- [@typescript-eslint/no-invalid-void-type](../docs/lint/rules/typescript/no-invalid-void-type.md): Disallow `void` outside of return types and generic type arguments
+- [@typescript-eslint/no-loop-func](../docs/lint/rules/typescript/no-loop-func.md): Disallow functions in loops that use a variable the loop changes (deprecated)
+- [@typescript-eslint/no-loss-of-precision](../docs/lint/rules/typescript/no-loss-of-precision.md): Disallow number literals that cannot be stored exactly as written (deprecated)
+- [@typescript-eslint/no-magic-numbers](../docs/lint/rules/typescript/no-magic-numbers.md): Disallow numbers that are used without a name
+- [@typescript-eslint/no-meaningless-void-operator](../docs/lint/rules/typescript/no-meaningless-void-operator.md): Disallow `void` in front of an expression that has no value to discard
+- [@typescript-eslint/no-misused-new](../docs/lint/rules/typescript/no-misused-new.md): Disallow `new` in a class and `constructor` in an interface
+- [@typescript-eslint/no-misused-promises](../docs/lint/rules/typescript/no-misused-promises.md): Disallow promises where the code around them cannot handle one
+- [@typescript-eslint/no-misused-spread](../docs/lint/rules/typescript/no-misused-spread.md): Disallow `...` on values that do not spread the way they look
+- [@typescript-eslint/no-mixed-enums](../docs/lint/rules/typescript/no-mixed-enums.md): Disallow enums that have both number and string members
+- [@typescript-eslint/no-namespace](../docs/lint/rules/typescript/no-namespace.md): Disallow TypeScript `namespace` and `module` blocks
+- [@typescript-eslint/no-non-null-asserted-nullish-coalescing](../docs/lint/rules/typescript/no-non-null-asserted-nullish-coalescing.md): Disallow `!` on the left side of `??`
+- [@typescript-eslint/no-non-null-asserted-optional-chain](../docs/lint/rules/typescript/no-non-null-asserted-optional-chain.md): Disallow `!` after an optional chain
+- [@typescript-eslint/no-non-null-assertion](../docs/lint/rules/typescript/no-non-null-assertion.md): Disallow the non-null assertion `value!`
+- [@typescript-eslint/no-redeclare](../docs/lint/rules/typescript/no-redeclare.md): Disallow declaring the same name twice in one scope
+- [@typescript-eslint/no-redundant-type-constituents](../docs/lint/rules/typescript/no-redundant-type-constituents.md): Disallow members of unions and intersections that change nothing or swallow the rest
+- [@typescript-eslint/no-require-imports](../docs/lint/rules/typescript/no-require-imports.md): Disallow `require()` in favor of `import`
+- [@typescript-eslint/no-restricted-imports](../docs/lint/rules/typescript/no-restricted-imports.md): Disallow imports of the modules you list, with an exception for type imports (deprecated)
+- [@typescript-eslint/no-restricted-types](../docs/lint/rules/typescript/no-restricted-types.md): Disallow the types you list
+- [@typescript-eslint/no-shadow](../docs/lint/rules/typescript/no-shadow.md): Disallow a declaration that hides one with the same name in an outer scope
+- [@typescript-eslint/no-this-alias](../docs/lint/rules/typescript/no-this-alias.md): Disallow storing `this` in a variable
+- [@typescript-eslint/no-type-alias](../docs/lint/rules/typescript/no-type-alias.md): Disallow `type` aliases, or allow only some kinds of them (deprecated)
+- [@typescript-eslint/no-unnecessary-boolean-literal-compare](../docs/lint/rules/typescript/no-unnecessary-boolean-literal-compare.md): Disallow comparing a boolean with `true` or `false`
+- [@typescript-eslint/no-unnecessary-condition](../docs/lint/rules/typescript/no-unnecessary-condition.md): Disallow conditions that the types say are always true or always false
+- [@typescript-eslint/no-unnecessary-parameter-property-assignment](../docs/lint/rules/typescript/no-unnecessary-parameter-property-assignment.md): Disallow assigning a constructor parameter property to itself
+- [@typescript-eslint/no-unnecessary-qualifier](../docs/lint/rules/typescript/no-unnecessary-qualifier.md): Disallow naming the enclosing namespace or enum where the short name works
+- [@typescript-eslint/no-unnecessary-template-expression](../docs/lint/rules/typescript/no-unnecessary-template-expression.md): Disallow `${}` in a template literal where plain text or the value itself does the same
+- [@typescript-eslint/no-unnecessary-type-arguments](../docs/lint/rules/typescript/no-unnecessary-type-arguments.md): Disallow a type argument that is the same as the default of its type parameter
+- [@typescript-eslint/no-unnecessary-type-assertion](../docs/lint/rules/typescript/no-unnecessary-type-assertion.md): Disallow `as`, `<T>` and `!` assertions that do not change the type
+- [@typescript-eslint/no-unnecessary-type-constraint](../docs/lint/rules/typescript/no-unnecessary-type-constraint.md): Disallow `extends any` and `extends unknown` on a type parameter
+- [@typescript-eslint/no-unnecessary-type-conversion](../docs/lint/rules/typescript/no-unnecessary-type-conversion.md): Disallow converting a value to the type it already has
+- [@typescript-eslint/no-unnecessary-type-parameters](../docs/lint/rules/typescript/no-unnecessary-type-parameters.md): Disallow a type parameter that is used only once in a signature
+- [@typescript-eslint/no-unsafe-argument](../docs/lint/rules/typescript/no-unsafe-argument.md): Disallow passing a value of type `any` as an argument
+- [@typescript-eslint/no-unsafe-assignment](../docs/lint/rules/typescript/no-unsafe-assignment.md): Disallow assigning a value of type `any` to a variable or a property
+- [@typescript-eslint/no-unsafe-call](../docs/lint/rules/typescript/no-unsafe-call.md): Disallow calling a value of type `any`
+- [@typescript-eslint/no-unsafe-declaration-merging](../docs/lint/rules/typescript/no-unsafe-declaration-merging.md): Disallow a class and an interface with the same name
+- [@typescript-eslint/no-unsafe-enum-assignment](../docs/lint/rules/typescript/no-unsafe-enum-assignment.md): Disallow giving a plain number or string to a place typed as an enum
+- [@typescript-eslint/no-unsafe-enum-comparison](../docs/lint/rules/typescript/no-unsafe-enum-comparison.md): Disallow comparing an enum value with a plain number or string
+- [@typescript-eslint/no-unsafe-function-type](../docs/lint/rules/typescript/no-unsafe-function-type.md): Disallow the built-in `Function` type
+- [@typescript-eslint/no-unsafe-member-access](../docs/lint/rules/typescript/no-unsafe-member-access.md): Disallow reading a property of a value of type `any`
+- [@typescript-eslint/no-unsafe-return](../docs/lint/rules/typescript/no-unsafe-return.md): Disallow returning a value of type `any` from a function
+- [@typescript-eslint/no-unsafe-type-assertion](../docs/lint/rules/typescript/no-unsafe-type-assertion.md): Disallow type assertions that narrow a type
+- [@typescript-eslint/no-unsafe-unary-minus](../docs/lint/rules/typescript/no-unsafe-unary-minus.md): Require the operand of unary `-` to be a number or a bigint
+- [@typescript-eslint/no-unused-expressions](../docs/lint/rules/typescript/no-unused-expressions.md): Disallow statements that compute a value and do nothing with it
+- [@typescript-eslint/no-unused-private-class-members](../docs/lint/rules/typescript/no-unused-private-class-members.md): Disallow private class members that are never used
+- [@typescript-eslint/no-unused-vars](../docs/lint/rules/typescript/no-unused-vars.md): Disallow variables, functions, parameters, imports, and types that are never used
+- [@typescript-eslint/no-use-before-define](../docs/lint/rules/typescript/no-use-before-define.md): Disallow using a variable, function, class, enum, or type above the line that declares it
+- [@typescript-eslint/no-useless-constructor](../docs/lint/rules/typescript/no-useless-constructor.md): Disallow constructors that do what the default constructor does
+- [@typescript-eslint/no-useless-default-assignment](../docs/lint/rules/typescript/no-useless-default-assignment.md): Disallow default values that can never be used
+- [@typescript-eslint/no-useless-empty-export](../docs/lint/rules/typescript/no-useless-empty-export.md): Disallow `export {}` in a file that is already a module
+- [@typescript-eslint/no-var-requires](../docs/lint/rules/typescript/no-var-requires.md): Disallow `const x = require()` in favor of `import` (deprecated)
+- [@typescript-eslint/no-wrapper-object-types](../docs/lint/rules/typescript/no-wrapper-object-types.md): Disallow `String`, `Number`, `Boolean`, `BigInt`, `Symbol`, and `Object` as types
+- [@typescript-eslint/non-nullable-type-assertion-style](../docs/lint/rules/typescript/non-nullable-type-assertion-style.md): Require `value!` instead of `value as T` when the assertion only removes `null` and `undefined`
+- [@typescript-eslint/only-throw-error](../docs/lint/rules/typescript/only-throw-error.md): Disallow throwing values that are not `Error` objects
+- [@typescript-eslint/parameter-properties](../docs/lint/rules/typescript/parameter-properties.md): Require or disallow parameter properties in class constructors
+- [@typescript-eslint/prefer-as-const](../docs/lint/rules/typescript/prefer-as-const.md): Require `as const` instead of repeating a literal as its own type
+- [@typescript-eslint/prefer-destructuring](../docs/lint/rules/typescript/prefer-destructuring.md): Require destructuring to read a property or an element into a variable
+- [@typescript-eslint/prefer-enum-initializers](../docs/lint/rules/typescript/prefer-enum-initializers.md): Require every enum member to have an explicit value
+- [@typescript-eslint/prefer-find](../docs/lint/rules/typescript/prefer-find.md): Require `.find()` instead of `.filter()[0]` to get the first match
+- [@typescript-eslint/prefer-for-of](../docs/lint/rules/typescript/prefer-for-of.md): Require `for...of` instead of a `for` loop that only uses its index to read the array
+- [@typescript-eslint/prefer-function-type](../docs/lint/rules/typescript/prefer-function-type.md): Require a function type instead of an interface or object type with only a call signature
+- [@typescript-eslint/prefer-includes](../docs/lint/rules/typescript/prefer-includes.md): Require `.includes()` instead of comparing `.indexOf()` with `-1`
+- [@typescript-eslint/prefer-literal-enum-member](../docs/lint/rules/typescript/prefer-literal-enum-member.md): Require enum values to be literals, not computed expressions
+- [@typescript-eslint/prefer-namespace-keyword](../docs/lint/rules/typescript/prefer-namespace-keyword.md): Require `namespace` instead of `module` to declare a namespace
+- [@typescript-eslint/prefer-nullish-coalescing](../docs/lint/rules/typescript/prefer-nullish-coalescing.md): Require `??` instead of `||` or a ternary to give a default for `null` or `undefined`
+- [@typescript-eslint/prefer-optional-chain](../docs/lint/rules/typescript/prefer-optional-chain.md): Require `a?.b` instead of `a && a.b`, `!a || !a.b`, or `(a || {}).b`
+- [@typescript-eslint/prefer-promise-reject-errors](../docs/lint/rules/typescript/prefer-promise-reject-errors.md): Require an `Error` as the reason when a promise is rejected
+- [@typescript-eslint/prefer-readonly](../docs/lint/rules/typescript/prefer-readonly.md): Require `readonly` on private members that are only assigned in the constructor
+- [@typescript-eslint/prefer-readonly-parameter-types](../docs/lint/rules/typescript/prefer-readonly-parameter-types.md): Require the types of function parameters to be read-only
+- [@typescript-eslint/prefer-reduce-type-parameter](../docs/lint/rules/typescript/prefer-reduce-type-parameter.md): Require a type argument on `reduce` instead of a type assertion on the initial value
+- [@typescript-eslint/prefer-regexp-exec](../docs/lint/rules/typescript/prefer-regexp-exec.md): Require `pattern.exec(text)` instead of `text.match(pattern)` when there is no `g` flag
+- [@typescript-eslint/prefer-return-this-type](../docs/lint/rules/typescript/prefer-return-this-type.md): Require the return type `this` for a method that returns `this`
+- [@typescript-eslint/prefer-string-starts-ends-with](../docs/lint/rules/typescript/prefer-string-starts-ends-with.md): Require `startsWith` and `endsWith` instead of other ways to test the start or end of a string
+- [@typescript-eslint/prefer-ts-expect-error](../docs/lint/rules/typescript/prefer-ts-expect-error.md): Require `@ts-expect-error` instead of `@ts-ignore` (deprecated)
+- [@typescript-eslint/promise-function-async](../docs/lint/rules/typescript/promise-function-async.md): Require functions that return a promise to be `async`
+- [@typescript-eslint/related-getter-setter-pairs](../docs/lint/rules/typescript/related-getter-setter-pairs.md): Require the type of a getter to be assignable to the type of its setter
+- [@typescript-eslint/require-array-sort-compare](../docs/lint/rules/typescript/require-array-sort-compare.md): Require a compare function in calls to `sort` and `toSorted` on arrays
+- [@typescript-eslint/require-await](../docs/lint/rules/typescript/require-await.md): Disallow `async` functions that never `await` and do not return a promise
+- [@typescript-eslint/restrict-plus-operands](../docs/lint/rules/typescript/restrict-plus-operands.md): Require both operands of `+` to be numbers, bigints, or strings
+- [@typescript-eslint/restrict-template-expressions](../docs/lint/rules/typescript/restrict-template-expressions.md): Disallow values in template literals that do not turn into a useful string
+- [@typescript-eslint/return-await](../docs/lint/rules/typescript/return-await.md): Enforce consistent use of `await` when an `async` function returns a promise
+- [@typescript-eslint/sort-type-constituents](../docs/lint/rules/typescript/sort-type-constituents.md): Require the members of union and intersection types to be sorted (deprecated)
+- [@typescript-eslint/strict-boolean-expressions](../docs/lint/rules/typescript/strict-boolean-expressions.md): Disallow nullable numbers, strings, and booleans, `any`, and always-true values in conditions
+- [@typescript-eslint/strict-void-return](../docs/lint/rules/typescript/strict-void-return.md): Disallow passing a function that returns a value where a `void` function is expected
+- [@typescript-eslint/switch-exhaustiveness-check](../docs/lint/rules/typescript/switch-exhaustiveness-check.md): Require a `switch` on a union or an enum to have a `case` for every member
+- [@typescript-eslint/triple-slash-reference](../docs/lint/rules/typescript/triple-slash-reference.md): Disallow `/// <reference />` comments where an `import` does the job
+- [@typescript-eslint/typedef](../docs/lint/rules/typescript/typedef.md): Require type annotations in the places you choose (deprecated)
+- [@typescript-eslint/unbound-method](../docs/lint/rules/typescript/unbound-method.md): Disallow taking a method off its object without binding it
+- [@typescript-eslint/unified-signatures](../docs/lint/rules/typescript/unified-signatures.md): Disallow overloads that can be written as one signature
+- [@typescript-eslint/use-unknown-in-catch-callback-variable](../docs/lint/rules/typescript/use-unknown-in-catch-callback-variable.md): Require the parameter of a promise rejection callback to be typed `unknown`
+- [unicorn/catch-error-name](../docs/lint/rules/unicorn/catch-error-name.md): Enforce one name for the error in `catch` clauses and promise handlers
+- [unicorn/consistent-assert](../docs/lint/rules/unicorn/consistent-assert.md): Require `assert.ok(value)` instead of `assert(value)` with `node:assert`
+- [unicorn/consistent-date-clone](../docs/lint/rules/unicorn/consistent-date-clone.md): Require `new Date(date)` instead of `new Date(date.getTime())` to copy a date
+- [unicorn/consistent-empty-array-spread](../docs/lint/rules/unicorn/consistent-empty-array-spread.md): Require both branches of a spread ternary in an array to have the same type
+- [unicorn/consistent-existence-index-check](../docs/lint/rules/unicorn/consistent-existence-index-check.md): Require `=== -1` and `!== -1` to test the result of `indexOf()` and `findIndex()`
+- [unicorn/consistent-function-scoping](../docs/lint/rules/unicorn/consistent-function-scoping.md): Require functions that use nothing from the enclosing function to be moved out of it
+- [unicorn/consistent-template-literal-escape](../docs/lint/rules/unicorn/consistent-template-literal-escape.md): Enforce one way to escape `${` in template literals
+- [unicorn/custom-error-definition](../docs/lint/rules/unicorn/custom-error-definition.md): Enforce that subclasses of `Error` set `name` and pass the message to `super()`
+- [unicorn/empty-brace-spaces](../docs/lint/rules/unicorn/empty-brace-spaces.md): Disallow spaces and line breaks inside empty braces
+- [unicorn/error-message](../docs/lint/rules/unicorn/error-message.md): Require a message when creating a built-in error
+- [unicorn/escape-case](../docs/lint/rules/unicorn/escape-case.md): Require uppercase hexadecimal digits in escape sequences
+- [unicorn/explicit-length-check](../docs/lint/rules/unicorn/explicit-length-check.md): Require `length` and `size` to be compared with a number
+- [unicorn/explicit-timer-delay](../docs/lint/rules/unicorn/explicit-timer-delay.md): Require or disallow an explicit delay for `setTimeout()` and `setInterval()`
+- [unicorn/filename-case](../docs/lint/rules/unicorn/filename-case.md): Enforce one case style for file names
+- [unicorn/import-style](../docs/lint/rules/unicorn/import-style.md): Enforce how each module is imported: named, default, namespace, or for side effects
+- [unicorn/max-nested-calls](../docs/lint/rules/unicorn/max-nested-calls.md): Enforce a maximum depth of calls nested in the arguments of other calls
+- [unicorn/new-for-builtins](../docs/lint/rules/unicorn/new-for-builtins.md): Require `new` for built-in classes and disallow it for `String`, `Number`, `Boolean`, `Symbol`, `BigInt`
+- [unicorn/no-abusive-eslint-disable](../docs/lint/rules/unicorn/no-abusive-eslint-disable.md): Require `eslint-disable` comments to name the rules they turn off
+- [unicorn/no-accessor-recursion](../docs/lint/rules/unicorn/no-accessor-recursion.md): Disallow a getter or setter that uses its own property on `this`
+- [unicorn/no-anonymous-default-export](../docs/lint/rules/unicorn/no-anonymous-default-export.md): Require a name for a function or class that is the default export
+- [unicorn/no-array-callback-reference](../docs/lint/rules/unicorn/no-array-callback-reference.md): Disallow passing a function by name to array methods such as `map` and `filter`
+- [unicorn/no-array-fill-with-reference-type](../docs/lint/rules/unicorn/no-array-fill-with-reference-type.md): Disallow filling an array with one object, array, or class instance
+- [unicorn/no-array-for-each](../docs/lint/rules/unicorn/no-array-for-each.md): Require a `for...of` loop instead of `.forEach()`
+- [unicorn/no-array-method-this-argument](../docs/lint/rules/unicorn/no-array-method-this-argument.md): Disallow the `thisArg` argument of array methods such as `map` and `filter`
+- [unicorn/no-array-reduce](../docs/lint/rules/unicorn/no-array-reduce.md): Disallow `reduce()` and `reduceRight()` in favor of a loop
+- [unicorn/no-array-reverse](../docs/lint/rules/unicorn/no-array-reverse.md): Require `toReversed()` instead of `reverse()`, which changes the array
+- [unicorn/no-array-sort](../docs/lint/rules/unicorn/no-array-sort.md): Require `toSorted()` instead of `sort()`, which changes the array
+- [unicorn/no-await-expression-member](../docs/lint/rules/unicorn/no-await-expression-member.md): Disallow reading a property directly from an `await` expression
+- [unicorn/no-await-in-promise-methods](../docs/lint/rules/unicorn/no-await-in-promise-methods.md): Disallow `await` on the elements of the array passed to `Promise.all()` and similar methods
+- [unicorn/no-confusing-array-with](../docs/lint/rules/unicorn/no-confusing-array-with.md): Disallow a negative index and `.length` as the index of `Array#with()`
+- [unicorn/no-console-spaces](../docs/lint/rules/unicorn/no-console-spaces.md): Disallow spaces at the edges of strings where `console.log()` already adds one
+- [unicorn/no-document-cookie](../docs/lint/rules/unicorn/no-document-cookie.md): Disallow assigning to `document.cookie`
+- [unicorn/no-empty-file](../docs/lint/rules/unicorn/no-empty-file.md): Disallow files that contain no code
+- [unicorn/no-hex-escape](../docs/lint/rules/unicorn/no-hex-escape.md): Require Unicode escapes such as `\u001B` instead of hexadecimal escapes such as `\x1B`
+- [unicorn/no-immediate-mutation](../docs/lint/rules/unicorn/no-immediate-mutation.md): Disallow changing an array, object, `Set`, or `Map` in the statement right after creating it
+- [unicorn/no-instanceof-array](../docs/lint/rules/unicorn/no-instanceof-array.md): Require `Array.isArray()` instead of `instanceof Array`
+- [unicorn/no-instanceof-builtins](../docs/lint/rules/unicorn/no-instanceof-builtins.md): Disallow `instanceof` with built-in constructors such as `Array`, `String`, and `Function`
+- [unicorn/no-invalid-fetch-options](../docs/lint/rules/unicorn/no-invalid-fetch-options.md): Disallow a `body` in `fetch()` and `new Request()` when the method is `GET` or `HEAD`
+- [unicorn/no-invalid-remove-event-listener](../docs/lint/rules/unicorn/no-invalid-remove-event-listener.md): Disallow passing a new function to `removeEventListener()`
+- [unicorn/no-length-as-slice-end](../docs/lint/rules/unicorn/no-length-as-slice-end.md): Disallow passing `.length` as the end argument of `.slice()`
+- [unicorn/no-lonely-if](../docs/lint/rules/unicorn/no-lonely-if.md): Disallow an `if` as the only statement in another `if` when neither has an `else`
+- [unicorn/no-magic-array-flat-depth](../docs/lint/rules/unicorn/no-magic-array-flat-depth.md): Disallow an unexplained number as the depth of `.flat()`
+- [unicorn/no-negated-condition](../docs/lint/rules/unicorn/no-negated-condition.md): Disallow a negated condition in an `if` with an `else` and in a ternary
+- [unicorn/no-negation-in-equality-check](../docs/lint/rules/unicorn/no-negation-in-equality-check.md): Disallow `!` on the left side of `===`, `!==`, `==`, and `!=`
+- [unicorn/no-nested-ternary](../docs/lint/rules/unicorn/no-nested-ternary.md): Disallow deeply nested ternaries, and require parentheses around a ternary in a ternary
+- [unicorn/no-new-array](../docs/lint/rules/unicorn/no-new-array.md): Disallow `new Array()` with a single argument
+- [unicorn/no-new-buffer](../docs/lint/rules/unicorn/no-new-buffer.md): Require `Buffer.from()` or `Buffer.alloc()` instead of the deprecated `new Buffer()`
+- [unicorn/no-null](../docs/lint/rules/unicorn/no-null.md): Disallow the `null` literal in favor of `undefined`
+- [unicorn/no-object-as-default-parameter](../docs/lint/rules/unicorn/no-object-as-default-parameter.md): Disallow an object literal with properties as the default value of a parameter
+- [unicorn/no-process-exit](../docs/lint/rules/unicorn/no-process-exit.md): Disallow `process.exit()`
+- [unicorn/no-single-promise-in-promise-methods](../docs/lint/rules/unicorn/no-single-promise-in-promise-methods.md): Disallow an array with one item in `Promise.all()`, `Promise.any()`, and `Promise.race()`
+- [unicorn/no-static-only-class](../docs/lint/rules/unicorn/no-static-only-class.md): Disallow classes that have only `static` members
+- [unicorn/no-thenable](../docs/lint/rules/unicorn/no-thenable.md): Disallow a `then` property on objects, classes, and module exports
+- [unicorn/no-this-assignment](../docs/lint/rules/unicorn/no-this-assignment.md): Disallow assigning `this` to a variable
+- [unicorn/no-typeof-undefined](../docs/lint/rules/unicorn/no-typeof-undefined.md): Require comparing with `undefined` directly instead of `typeof x === "undefined"`
+- [unicorn/no-unnecessary-array-flat-depth](../docs/lint/rules/unicorn/no-unnecessary-array-flat-depth.md): Disallow passing `1` as the depth to `Array#flat()`
+- [unicorn/no-unnecessary-array-splice-count](../docs/lint/rules/unicorn/no-unnecessary-array-splice-count.md): Disallow `.length` or `Infinity` as the count of `splice()` and `toSpliced()`
+- [unicorn/no-unnecessary-await](../docs/lint/rules/unicorn/no-unnecessary-await.md): Disallow `await` on a value that cannot be a promise
+- [unicorn/no-unnecessary-slice-end](../docs/lint/rules/unicorn/no-unnecessary-slice-end.md): Disallow `.length` or `Infinity` as the end of `slice()`
+- [unicorn/no-unreadable-array-destructuring](../docs/lint/rules/unicorn/no-unreadable-array-destructuring.md): Disallow array destructuring that skips two or more values in a row
+- [unicorn/no-unreadable-iife](../docs/lint/rules/unicorn/no-unreadable-iife.md): Disallow calling an arrow function in place when its body is in parentheses
+- [unicorn/no-useless-collection-argument](../docs/lint/rules/unicorn/no-useless-collection-argument.md): Disallow empty arguments and fallbacks in `new Set()`, `Map`, `WeakSet`, and `WeakMap`
+- [unicorn/no-useless-error-capture-stack-trace](../docs/lint/rules/unicorn/no-useless-error-capture-stack-trace.md): Disallow `Error.captureStackTrace()` in the constructor of an `Error` subclass
+- [unicorn/no-useless-fallback-in-spread](../docs/lint/rules/unicorn/no-useless-fallback-in-spread.md): Disallow an empty object as the fallback when spreading into an object literal
+- [unicorn/no-useless-iterator-to-array](../docs/lint/rules/unicorn/no-useless-iterator-to-array.md): Disallow `.toArray()` on an iterator where the iterator itself works
+- [unicorn/no-useless-length-check](../docs/lint/rules/unicorn/no-useless-length-check.md): Disallow checking an array's length next to `.some()` or `.every()` where it changes nothing
+- [unicorn/no-useless-promise-resolve-reject](../docs/lint/rules/unicorn/no-useless-promise-resolve-reject.md): Disallow returning `Promise.resolve()` or `Promise.reject()` from an async function or promise callback
+- [unicorn/no-useless-spread](../docs/lint/rules/unicorn/no-useless-spread.md): Disallow spreads that only build an array or object to take it apart or copy it again
+- [unicorn/no-useless-switch-case](../docs/lint/rules/unicorn/no-useless-switch-case.md): Disallow empty `case` clauses that fall through to the last `default`
+- [unicorn/no-useless-undefined](../docs/lint/rules/unicorn/no-useless-undefined.md): Disallow `undefined` where leaving it out means the same
+- [unicorn/no-zero-fractions](../docs/lint/rules/unicorn/no-zero-fractions.md): Disallow numbers with a zero fraction or a dangling dot
+- [unicorn/number-literal-case](../docs/lint/rules/unicorn/number-literal-case.md): Require lowercase prefixes and exponents, and uppercase hexadecimal digits, in numbers
+- [unicorn/numeric-separators-style](../docs/lint/rules/unicorn/numeric-separators-style.md): Enforce how digits are grouped with `_` in numbers
+- [unicorn/prefer-add-event-listener](../docs/lint/rules/unicorn/prefer-add-event-listener.md): Require `addEventListener()` instead of assigning to `on` properties such as `onclick`
+- [unicorn/prefer-array-find](../docs/lint/rules/unicorn/prefer-array-find.md): Require `.find()` or `.findLast()` instead of taking one element from `.filter()`
+- [unicorn/prefer-array-flat](../docs/lint/rules/unicorn/prefer-array-flat.md): Require `.flat()` instead of flattening an array with `concat`, `reduce` or `flatMap`
+- [unicorn/prefer-array-flat-map](../docs/lint/rules/unicorn/prefer-array-flat-map.md): Require one `.flatMap()` instead of `.map().flat()` or `.filter().flatMap()`
+- [unicorn/prefer-array-index-of](../docs/lint/rules/unicorn/prefer-array-index-of.md): Require `.indexOf()` instead of `.findIndex()` when looking for a value
+- [unicorn/prefer-array-some](../docs/lint/rules/unicorn/prefer-array-some.md): Require `.some()` to test whether an array has a matching element
+- [unicorn/prefer-at](../docs/lint/rules/unicorn/prefer-at.md): Require `.at()` to read an element counted from the end of an array or string
+- [unicorn/prefer-bigint-literals](../docs/lint/rules/unicorn/prefer-bigint-literals.md): Require `BigInt` literals such as `123n` instead of `BigInt(123)`
+- [unicorn/prefer-blob-reading-methods](../docs/lint/rules/unicorn/prefer-blob-reading-methods.md): Require `blob.text()` and `blob.arrayBuffer()` instead of a `FileReader`
+- [unicorn/prefer-class-fields](../docs/lint/rules/unicorn/prefer-class-fields.md): Require class fields instead of `this` assignments of fixed values in the constructor
+- [unicorn/prefer-classlist-toggle](../docs/lint/rules/unicorn/prefer-classlist-toggle.md): Require `classList.toggle()` instead of choosing between `add()` and `remove()`
+- [unicorn/prefer-code-point](../docs/lint/rules/unicorn/prefer-code-point.md): Require `codePointAt()` and `String.fromCodePoint()` over `charCodeAt()` and `String.fromCharCode()`
+- [unicorn/prefer-date-now](../docs/lint/rules/unicorn/prefer-date-now.md): Require `Date.now()` to get the current time in milliseconds
+- [unicorn/prefer-default-parameters](../docs/lint/rules/unicorn/prefer-default-parameters.md): Require default parameters instead of reassigning a parameter in the function body
+- [unicorn/prefer-dom-node-append](../docs/lint/rules/unicorn/prefer-dom-node-append.md): Require `.append()` instead of `.appendChild()` on DOM nodes
+- [unicorn/prefer-dom-node-dataset](../docs/lint/rules/unicorn/prefer-dom-node-dataset.md): Require `.dataset` instead of the attribute methods for `data-*` attributes
+- [unicorn/prefer-dom-node-remove](../docs/lint/rules/unicorn/prefer-dom-node-remove.md): Require `child.remove()` instead of `parent.removeChild(child)`
+- [unicorn/prefer-dom-node-text-content](../docs/lint/rules/unicorn/prefer-dom-node-text-content.md): Require `.textContent` instead of `.innerText`
+- [unicorn/prefer-event-target](../docs/lint/rules/unicorn/prefer-event-target.md): Require `EventTarget` instead of `EventEmitter`
+- [unicorn/prefer-export-from](../docs/lint/rules/unicorn/prefer-export-from.md): Require `export ... from` to re-export instead of an import and a separate export
+- [unicorn/prefer-global-this](../docs/lint/rules/unicorn/prefer-global-this.md): Require `globalThis` instead of `window`, `self` and `global`
+- [unicorn/prefer-import-meta-properties](../docs/lint/rules/unicorn/prefer-import-meta-properties.md): Require `import.meta.dirname` and `import.meta.filename` instead of building them from the URL
+- [unicorn/prefer-includes](../docs/lint/rules/unicorn/prefer-includes.md): Require `.includes()` instead of comparing `.indexOf()` with `-1` or `0`
+- [unicorn/prefer-keyboard-event-key](../docs/lint/rules/unicorn/prefer-keyboard-event-key.md): Require `event.key` instead of `keyCode`, `charCode` and `which`
+- [unicorn/prefer-logical-operator-over-ternary](../docs/lint/rules/unicorn/prefer-logical-operator-over-ternary.md): Require `||` or `??` instead of a ternary that repeats its condition
+- [unicorn/prefer-math-min-max](../docs/lint/rules/unicorn/prefer-math-min-max.md): Require `Math.min()` and `Math.max()` instead of a ternary that picks the smaller or larger value
+- [unicorn/prefer-math-trunc](../docs/lint/rules/unicorn/prefer-math-trunc.md): Require `Math.trunc()` instead of bitwise tricks to drop the fraction of a number
+- [unicorn/prefer-modern-dom-apis](../docs/lint/rules/unicorn/prefer-modern-dom-apis.md): Require `.before()`, `.after()`, `.append()`, `.prepend()` and `.replaceWith()` over older DOM methods
+- [unicorn/prefer-modern-math-apis](../docs/lint/rules/unicorn/prefer-modern-math-apis.md): Require `Math.log10()`, `Math.log2()`, `Math.hypot()` and `Math.abs()` over hand-written formulas
+- [unicorn/prefer-module](../docs/lint/rules/unicorn/prefer-module.md): Require ES modules instead of CommonJS
+- [unicorn/prefer-native-coercion-functions](../docs/lint/rules/unicorn/prefer-native-coercion-functions.md): Require passing `String`, `Number`, `BigInt`, `Boolean` and `Symbol` directly instead of wrapping them
+- [unicorn/prefer-negative-index](../docs/lint/rules/unicorn/prefer-negative-index.md): Require a negative index instead of `.length - index`
+- [unicorn/prefer-node-protocol](../docs/lint/rules/unicorn/prefer-node-protocol.md): Require the `node:` prefix when importing Node.js built-in modules
+- [unicorn/prefer-number-coercion](../docs/lint/rules/unicorn/prefer-number-coercion.md): Require `Number()` instead of `parseFloat()` and base-10 `parseInt()`
+- [unicorn/prefer-number-properties](../docs/lint/rules/unicorn/prefer-number-properties.md): Require `Number.isNaN`, `Number.parseInt` and the like instead of the globals
+- [unicorn/prefer-object-from-entries](../docs/lint/rules/unicorn/prefer-object-from-entries.md): Require `Object.fromEntries()` to turn key-value pairs into an object
+- [unicorn/prefer-optional-catch-binding](../docs/lint/rules/unicorn/prefer-optional-catch-binding.md): Require `catch {}` without a parameter when the error is not used
+- [unicorn/prefer-prototype-methods](../docs/lint/rules/unicorn/prefer-prototype-methods.md): Require borrowing a method from the prototype instead of from an empty `[]` or `{}`
+- [unicorn/prefer-query-selector](../docs/lint/rules/unicorn/prefer-query-selector.md): Require `querySelector()` and `querySelectorAll()` instead of the `getElement...` methods
+- [unicorn/prefer-reflect-apply](../docs/lint/rules/unicorn/prefer-reflect-apply.md): Require `Reflect.apply()` instead of `Function.prototype.apply()`
+- [unicorn/prefer-regexp-test](../docs/lint/rules/unicorn/prefer-regexp-test.md): Require `RegExp#test()` instead of `String#match()` and `RegExp#exec()` for a yes or no answer
+- [unicorn/prefer-response-static-json](../docs/lint/rules/unicorn/prefer-response-static-json.md): Require `Response.json()` instead of `new Response(JSON.stringify())`
+- [unicorn/prefer-set-has](../docs/lint/rules/unicorn/prefer-set-has.md): Require `Set#has()` instead of `Array#includes()` for an array that is only searched
+- [unicorn/prefer-set-size](../docs/lint/rules/unicorn/prefer-set-size.md): Require `Set#size` instead of converting the `Set` to an array to read `length`
+- [unicorn/prefer-single-call](../docs/lint/rules/unicorn/prefer-single-call.md): Require one call instead of several in a row to `push()`, `unshift()`, `classList.add()` and the like
+- [unicorn/prefer-spread](../docs/lint/rules/unicorn/prefer-spread.md): Require the spread operator instead of `Array.from()`, `concat()`, `slice()` and `toSpliced()`
+- [unicorn/prefer-string-raw](../docs/lint/rules/unicorn/prefer-string-raw.md): Require `String.raw` for strings that escape backslashes
+- [unicorn/prefer-string-replace-all](../docs/lint/rules/unicorn/prefer-string-replace-all.md): Require `replaceAll()` instead of `replace()` with a global regex
+- [unicorn/prefer-string-slice](../docs/lint/rules/unicorn/prefer-string-slice.md): Require `slice()` instead of `substr()` and `substring()`
+- [unicorn/prefer-string-starts-ends-with](../docs/lint/rules/unicorn/prefer-string-starts-ends-with.md): Require `startsWith()` and `endsWith()` instead of a regex with `^` or `$`
+- [unicorn/prefer-string-trim-start-end](../docs/lint/rules/unicorn/prefer-string-trim-start-end.md): Require `trimStart()` and `trimEnd()` instead of `trimLeft()` and `trimRight()`
+- [unicorn/prefer-structured-clone](../docs/lint/rules/unicorn/prefer-structured-clone.md): Require `structuredClone()` for deep clones
+- [unicorn/prefer-ternary](../docs/lint/rules/unicorn/prefer-ternary.md): Require a ternary instead of an `if`/`else` where both branches do the same kind of thing
+- [unicorn/prefer-top-level-await](../docs/lint/rules/unicorn/prefer-top-level-await.md): Require top-level `await` instead of promise chains and async wrappers at the top of a module
+- [unicorn/prefer-type-error](../docs/lint/rules/unicorn/prefer-type-error.md): Require `TypeError` when the `throw` follows a type check
+- [unicorn/relative-url-style](../docs/lint/rules/unicorn/relative-url-style.md): Enforce one style for relative URLs in `new URL()`: with or without `./`
+- [unicorn/require-array-join-separator](../docs/lint/rules/unicorn/require-array-join-separator.md): Require the separator argument of `Array#join()`
+- [unicorn/require-module-attributes](../docs/lint/rules/unicorn/require-module-attributes.md): Disallow an empty attribute list in `import`, `export` and `import()`
+- [unicorn/require-module-specifiers](../docs/lint/rules/unicorn/require-module-specifiers.md): Disallow empty braces in `import` and `export` statements
+- [unicorn/require-number-to-fixed-digits-argument](../docs/lint/rules/unicorn/require-number-to-fixed-digits-argument.md): Require the digits argument of `Number#toFixed()`
+- [unicorn/require-post-message-target-origin](../docs/lint/rules/unicorn/require-post-message-target-origin.md): Require the `targetOrigin` argument of `window.postMessage()`
+- [unicorn/switch-case-braces](../docs/lint/rules/unicorn/switch-case-braces.md): Enforce braces, or no braces, around the body of each `case`
+- [unicorn/switch-case-break-position](../docs/lint/rules/unicorn/switch-case-break-position.md): Require `break`, `return`, `continue` and `throw` inside the braces of a `case`
+- [unicorn/text-encoding-identifier-case](../docs/lint/rules/unicorn/text-encoding-identifier-case.md): Enforce one spelling for the encoding names `utf8` and `ascii`
+- [unicorn/throw-new-error](../docs/lint/rules/unicorn/throw-new-error.md): Require `new` when creating an error
+- [vitest/consistent-each-for](../docs/lint/rules/vitest/consistent-each-for.md): Enforce either `.each` or `.for` for parameterized tests
+- [vitest/consistent-test-filename](../docs/lint/rules/vitest/consistent-test-filename.md): Require test files to follow one naming pattern
+- [vitest/consistent-test-it](../docs/lint/rules/vitest/consistent-test-it.md): Enforce one of `test` or `it` for defining tests
+- [vitest/consistent-vitest-vi](../docs/lint/rules/vitest/consistent-vitest-vi.md): Enforce one of `vi` or `vitest` for Vitest's helper object
+- [vitest/expect-expect](../docs/lint/rules/vitest/expect-expect.md): Require every test to make at least one assertion
+- [vitest/hoisted-apis-on-top](../docs/lint/rules/vitest/hoisted-apis-on-top.md): Require `vi.mock`, `vi.unmock` and `vi.hoisted` at the top level of the file
+- [vitest/max-expects](../docs/lint/rules/vitest/max-expects.md): Enforce a maximum number of `expect()` calls in a test
+- [vitest/max-nested-describe](../docs/lint/rules/vitest/max-nested-describe.md): Enforce a maximum depth of nested `describe()` calls
+- [vitest/no-alias-methods](../docs/lint/rules/vitest/no-alias-methods.md): Disallow matcher aliases such as `toBeCalled` in favor of `toHaveBeenCalled`
+- [vitest/no-commented-out-tests](../docs/lint/rules/vitest/no-commented-out-tests.md): Disallow tests that are inside a comment
+- [vitest/no-conditional-expect](../docs/lint/rules/vitest/no-conditional-expect.md): Disallow `expect` inside `if`, `catch` and other code that only runs sometimes
+- [vitest/no-conditional-in-test](../docs/lint/rules/vitest/no-conditional-in-test.md): Disallow `if`, `switch`, `? :`, `&&`, `||` and `??` inside a test
+- [vitest/no-conditional-tests](../docs/lint/rules/vitest/no-conditional-tests.md): Disallow `test` and `describe` inside an `if` statement
+- [vitest/no-disabled-tests](../docs/lint/rules/vitest/no-disabled-tests.md): Disallow skipped tests such as `test.skip` and `describe.skip`
+- [vitest/no-duplicate-hooks](../docs/lint/rules/vitest/no-duplicate-hooks.md): Disallow using the same hook twice in one `describe` block
+- [vitest/no-focused-tests](../docs/lint/rules/vitest/no-focused-tests.md): Disallow `test.only` and `describe.only`
+- [vitest/no-hooks](../docs/lint/rules/vitest/no-hooks.md): Disallow `beforeAll`, `beforeEach`, `afterEach` and `afterAll`
+- [vitest/no-identical-title](../docs/lint/rules/vitest/no-identical-title.md): Disallow two tests or two `describe` blocks with the same title in one block
+- [vitest/no-import-node-test](../docs/lint/rules/vitest/no-import-node-test.md): Disallow importing from `node:test` in a project that uses Vitest
+- [vitest/no-importing-vitest-globals](../docs/lint/rules/vitest/no-importing-vitest-globals.md): Disallow importing `test`, `expect`, `vi` and the other Vitest globals
+- [vitest/no-interpolation-in-snapshots](../docs/lint/rules/vitest/no-interpolation-in-snapshots.md): Disallow `${}` in inline snapshots
+- [vitest/no-large-snapshots](../docs/lint/rules/vitest/no-large-snapshots.md): Disallow snapshots that are longer than a set number of lines
+- [vitest/no-mocks-import](../docs/lint/rules/vitest/no-mocks-import.md): Disallow importing from a `__mocks__` directory
+- [vitest/no-restricted-matchers](../docs/lint/rules/vitest/no-restricted-matchers.md): Disallow the matchers and modifiers you list
+- [vitest/no-restricted-vi-methods](../docs/lint/rules/vitest/no-restricted-vi-methods.md): Disallow the `vi` methods you list
+- [vitest/no-standalone-expect](../docs/lint/rules/vitest/no-standalone-expect.md): Disallow `expect` outside of a `test` or `it` block
+- [vitest/no-test-prefixes](../docs/lint/rules/vitest/no-test-prefixes.md): Require `.only` and `.skip` instead of the `f` and `x` prefixes
+- [vitest/no-test-return-statement](../docs/lint/rules/vitest/no-test-return-statement.md): Disallow `return expect(..)` in a test
+- [vitest/no-unneeded-async-expect-function](../docs/lint/rules/vitest/no-unneeded-async-expect-function.md): Disallow an async function around a single awaited call in `expect`
+- [vitest/padding-around-after-all-blocks](../docs/lint/rules/vitest/padding-around-after-all-blocks.md): Require a blank line before each `afterAll` call
+- [vitest/padding-around-test-blocks](../docs/lint/rules/vitest/padding-around-test-blocks.md): Require a blank line before each `test` and `it` call
+- [vitest/prefer-called-exactly-once-with](../docs/lint/rules/vitest/prefer-called-exactly-once-with.md): Require `toHaveBeenCalledExactlyOnceWith()` over separate call count and argument checks
+- [vitest/prefer-called-once](../docs/lint/rules/vitest/prefer-called-once.md): Require `toHaveBeenCalledOnce()` instead of `toHaveBeenCalledTimes(1)`
+- [vitest/prefer-called-times](../docs/lint/rules/vitest/prefer-called-times.md): Require `toHaveBeenCalledTimes(1)` instead of `toHaveBeenCalledOnce()`
+- [vitest/prefer-called-with](../docs/lint/rules/vitest/prefer-called-with.md): Require `toHaveBeenCalledWith()` instead of `toHaveBeenCalled()`
+- [vitest/prefer-comparison-matcher](../docs/lint/rules/vitest/prefer-comparison-matcher.md): Require matchers such as `toBeGreaterThan()` instead of comparing inside `expect()`
+- [vitest/prefer-describe-function-title](../docs/lint/rules/vitest/prefer-describe-function-title.md): Require `describe(fn, ...)` instead of a string with the name of an imported function
+- [vitest/prefer-each](../docs/lint/rules/vitest/prefer-each.md): Require `test.each` and `describe.each` instead of a loop around tests
+- [vitest/prefer-equality-matcher](../docs/lint/rules/vitest/prefer-equality-matcher.md): Require `toBe` or `toEqual` instead of comparing with `===` inside `expect`
+- [vitest/prefer-expect-assertions](../docs/lint/rules/vitest/prefer-expect-assertions.md): Require `expect.assertions()` or `expect.hasAssertions()` at the start of every test
+- [vitest/prefer-expect-resolves](../docs/lint/rules/vitest/prefer-expect-resolves.md): Require `await expect(promise).resolves` instead of `expect(await promise)`
+- [vitest/prefer-expect-type-of](../docs/lint/rules/vitest/prefer-expect-type-of.md): Require `toBeTypeOf` instead of `expect(typeof value).toBe(...)`
+- [vitest/prefer-hooks-in-order](../docs/lint/rules/vitest/prefer-hooks-in-order.md): Require hooks to be written in the order they run
+- [vitest/prefer-hooks-on-top](../docs/lint/rules/vitest/prefer-hooks-on-top.md): Require hooks to come before the tests in their block
+- [vitest/prefer-import-in-mock](../docs/lint/rules/vitest/prefer-import-in-mock.md): Require `import()` instead of a string path in `vi.mock()` and `vi.doMock()`
+- [vitest/prefer-importing-vitest-globals](../docs/lint/rules/vitest/prefer-importing-vitest-globals.md): Require `describe`, `test`, `expect` and `vi` to be imported from `vitest`
+- [vitest/prefer-lowercase-title](../docs/lint/rules/vitest/prefer-lowercase-title.md): Require the titles of tests and `describe` blocks to start with a lowercase letter
+- [vitest/prefer-mock-promise-shorthand](../docs/lint/rules/vitest/prefer-mock-promise-shorthand.md): Require `mockResolvedValue()` and `mockRejectedValue()` for mocks that return a promise
+- [vitest/prefer-mock-return-shorthand](../docs/lint/rules/vitest/prefer-mock-return-shorthand.md): Require `mockReturnValue()` for a mock that only returns a value
+- [vitest/prefer-snapshot-hint](../docs/lint/rules/vitest/prefer-snapshot-hint.md): Require a hint on `toMatchSnapshot()` and `toThrowErrorMatchingSnapshot()`
+- [vitest/prefer-spy-on](../docs/lint/rules/vitest/prefer-spy-on.md): Require `vi.spyOn()` instead of assigning `vi.fn()` to a property
+- [vitest/prefer-strict-boolean-matchers](../docs/lint/rules/vitest/prefer-strict-boolean-matchers.md): Require `toBe(true)` and `toBe(false)` instead of `toBeTruthy()` and `toBeFalsy()`
+- [vitest/prefer-strict-equal](../docs/lint/rules/vitest/prefer-strict-equal.md): Require `toStrictEqual()` instead of `toEqual()`
+- [vitest/prefer-to-be](../docs/lint/rules/vitest/prefer-to-be.md): Require `toBe()` for primitive literals, and `toBeNull()`, `toBeUndefined()`, `toBeNaN()`
+- [vitest/prefer-to-be-falsy](../docs/lint/rules/vitest/prefer-to-be-falsy.md): Require `toBeFalsy()` instead of `toBe(false)`
+- [vitest/prefer-to-be-object](../docs/lint/rules/vitest/prefer-to-be-object.md): Require `toBeObject()` when `expectTypeOf()` checks for an object
+- [vitest/prefer-to-be-truthy](../docs/lint/rules/vitest/prefer-to-be-truthy.md): Require `toBeTruthy()` instead of `toBe(true)`
+- [vitest/prefer-to-contain](../docs/lint/rules/vitest/prefer-to-contain.md): Require `toContain()` instead of comparing the result of `includes()` with a boolean
+- [vitest/prefer-to-have-been-called-times](../docs/lint/rules/vitest/prefer-to-have-been-called-times.md): Require `toHaveBeenCalledTimes()` instead of checking the length of `mock.calls`
+- [vitest/prefer-to-have-length](../docs/lint/rules/vitest/prefer-to-have-length.md): Require `toHaveLength()` instead of comparing the `length` property
+- [vitest/prefer-todo](../docs/lint/rules/vitest/prefer-todo.md): Require `test.todo` for tests that have no body yet
+- [vitest/require-awaited-expect-poll](../docs/lint/rules/vitest/require-awaited-expect-poll.md): Require `expect.poll` and `expect.element` assertions to be awaited or returned
+- [vitest/require-hook](../docs/lint/rules/vitest/require-hook.md): Require setup and teardown code to be inside a hook
+- [vitest/require-local-test-context-for-concurrent-snapshots](../docs/lint/rules/vitest/require-local-test-context-for-concurrent-snapshots.md): Require the `expect` of the test context for snapshots in concurrent tests
+- [vitest/require-mock-type-parameters](../docs/lint/rules/vitest/require-mock-type-parameters.md): Require a type parameter on `vi.fn()`
+- [vitest/require-test-timeout](../docs/lint/rules/vitest/require-test-timeout.md): Require every test to set a timeout
+- [vitest/require-to-throw-message](../docs/lint/rules/vitest/require-to-throw-message.md): Require `toThrow()` to say which error it expects
+- [vitest/require-top-level-describe](../docs/lint/rules/vitest/require-top-level-describe.md): Require tests and hooks to be inside a `describe` block
+- [vitest/valid-describe-callback](../docs/lint/rules/vitest/valid-describe-callback.md): Require `describe` to get a title and a callback with no parameters and no `return`
+- [vitest/valid-expect](../docs/lint/rules/vitest/valid-expect.md): Require `expect` to get a value, end in a called matcher, and be awaited when it is async
+- [vitest/valid-expect-in-promise](../docs/lint/rules/vitest/valid-expect-in-promise.md): Require a promise chain that contains `expect` to be awaited or returned from the test
+- [vitest/valid-title](../docs/lint/rules/vitest/valid-title.md): Require test and `describe` titles to be non-empty strings with no stray spaces or repeated prefix
+- [vitest/warn-todo](../docs/lint/rules/vitest/warn-todo.md): Disallow `.todo` on `test`, `it` and `describe`

@@ -1,0 +1,30 @@
+# Bun docs index: pm
+
+- [bunx](../docs/pm/bunx.md): Run packages from npm
+- [Catalogs](../docs/pm/catalogs.md): Share common dependency versions across multiple packages in a monorepo
+- [bun add](../docs/pm/cli/add.md): Add packages to your project with Bun's fast package manager
+- [bun audit](../docs/pm/cli/audit.md): Check your installed packages for known security vulnerabilities
+- [bun dedupe](../docs/pm/cli/dedupe.md): Remove duplicate versions of packages from bun.lock
+- [bun info](../docs/pm/cli/info.md): Display package metadata from the npm registry
+- [bun install](../docs/pm/cli/install.md): Install packages with Bun's fast package manager
+- [bun link](../docs/pm/cli/link.md): Link local packages for development
+- [bun outdated](../docs/pm/cli/outdated.md): Check for outdated dependencies
+- [bun patch](../docs/pm/cli/patch.md): Persistently patch node_modules packages in a git-friendly way
+- [bun pm](../docs/pm/cli/pm.md): Package manager utilities
+- [bun prune](../docs/pm/cli/prune.md): Remove packages that are not in bun.lock from node_modules
+- [bun publish](../docs/pm/cli/publish.md): Use `bun publish` to publish a package to the npm registry
+- [bun remove](../docs/pm/cli/remove.md): Remove dependencies from your project
+- [bun update](../docs/pm/cli/update.md): Update dependencies to the newest versions their ranges allow
+- [bun why](../docs/pm/cli/why.md): Explain why a package is installed
+- [bun --filter](../docs/pm/filter.md): Select packages by pattern in a monorepo using the --filter flag
+- [Global cache](../docs/pm/global-cache.md): How Bun stores and manages packages in its global cache
+- [Global virtual store](../docs/pm/global-store.md): Install packages once. Every project links to the same copy.
+- [Isolated installs](../docs/pm/isolated-installs.md): Strict dependency isolation similar to pnpm's approach
+- [Lifecycle scripts](../docs/pm/lifecycle.md): How Bun handles package lifecycle scripts securely
+- [Lockfile](../docs/pm/lockfile.md): Bun's lockfile format and configuration
+- [.npmrc support](../docs/pm/npmrc.md)
+- [Overrides and resolutions](../docs/pm/overrides.md): Control metadependency versions with npm overrides and Yarn resolutions
+- [Package extensions](../docs/pm/package-extensions.md): Add missing dependencies and peerDependencies to third-party packages with packageExtensions
+- [Scopes and registries](../docs/pm/scopes-registries.md): Configure private registries and scoped packages
+- [Security Scanner API](../docs/pm/security-scanner-api.md)
+- [Workspaces](../docs/pm/workspaces.md): Develop complex monorepos with multiple independent packages

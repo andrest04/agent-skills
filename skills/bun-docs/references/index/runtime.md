@@ -1,0 +1,70 @@
+# Bun docs index: runtime
+
+- [Bun Runtime](../docs/runtime.md): Execute JavaScript/TypeScript files, package.json scripts, and executable packages with Bun's fast runtime.
+- [Archive](../docs/runtime/archive.md): Create and extract tar and zip archives with Bun's fast native implementation
+- [Auto-install](../docs/runtime/auto-install.md): Bun's automatic package installation feature for standalone script execution
+- [Binary Data](../docs/runtime/binary-data.md): Working with binary data in JavaScript
+- [Bun APIs](../docs/runtime/bun-apis.md): Overview of Bun's native APIs available on the Bun global object and built-in modules
+- [bunfig.toml](../docs/runtime/bunfig.md): Configure Bun's behavior using its configuration file bunfig.toml
+- [C Compiler](../docs/runtime/c-compiler.md): Compile and run C from JavaScript with low overhead
+- [Type checking](../docs/runtime/check.md): Type check your TypeScript project with bun check
+- [Spawn](../docs/runtime/child-process.md): Spawn child processes with `Bun.spawn` or `Bun.spawnSync`
+- [Code generation from strings](../docs/runtime/code-generation-from-strings.md): Make eval(), new Function() and every other way a string becomes code throw, for the whole process, with --disallow-code-generation-from-strings.
+- [Color](../docs/runtime/color.md): Format colors as CSS, ANSI, numbers, hex strings, and more
+- [Console](../docs/runtime/console.md): The console object in Bun
+- [Cookies](../docs/runtime/cookies.md): Use Bun's native APIs for working with HTTP cookies
+- [Cron](../docs/runtime/cron.md): Schedule and parse cron jobs with Bun
+- [CSRF Protection](../docs/runtime/csrf.md): Generate and verify CSRF tokens with Bun's built-in API
+- [Debugging](../docs/runtime/debugger.md): Debug your Bun code with an interactive debugger using WebKit Inspector Protocol
+- [Diff](../docs/runtime/diff.md): Compare text and arrays, and create, parse and apply unified diffs with Bun.diff
+- [Environment Variables](../docs/runtime/environment-variables.md): Read and configure environment variables in Bun, including automatic .env file support
+- [FFI](../docs/runtime/ffi.md): Use Bun's FFI module to efficiently call native libraries from JavaScript
+- [File I/O](../docs/runtime/file-io.md): Bun provides a set of optimized APIs for reading and writing files.
+- [File System Router](../docs/runtime/file-system-router.md): Bun provides a fast API for resolving routes against file-system paths
+- [File Types](../docs/runtime/file-types.md): File types and loaders supported by Bun's bundler and runtime
+- [Glob](../docs/runtime/glob.md): Use Bun's fast native implementation of file globbing
+- [Globals](../docs/runtime/globals.md): Use Bun's global objects
+- [Hashing](../docs/runtime/hashing.md): Utility functions for hashing and verifying passwords with various cryptographically secure algorithms
+- [HTMLRewriter](../docs/runtime/html-rewriter.md): Use Bun's HTMLRewriter to transform HTML documents with CSS selectors
+- [Cookies](../docs/runtime/http/cookies.md): Work with cookies in HTTP requests and responses using Bun's built-in Cookie API.
+- [Error Handling](../docs/runtime/http/error-handling.md): Learn how to handle errors in Bun's development server
+- [Metrics](../docs/runtime/http/metrics.md): Monitor server activity with built-in metrics
+- [Routing](../docs/runtime/http/routing.md): Define routes in `Bun.serve` using static paths, parameters, and wildcards
+- [Server](../docs/runtime/http/server.md): Use `Bun.serve` to start a high-performance HTTP server in Bun
+- [TLS](../docs/runtime/http/tls.md): Enable TLS in Bun.serve
+- [WebSockets](../docs/runtime/http/websockets.md): Server-side WebSockets in Bun
+- [Image](../docs/runtime/image.md): Decode, transform, and encode images with a fast native pipeline
+- [JSON5](../docs/runtime/json5.md): Use Bun's built-in support for JSON5 files through both runtime APIs and bundler integration
+- [JSONL](../docs/runtime/jsonl.md): Parse newline-delimited JSON (JSONL) with Bun's built-in streaming parser
+- [JSX](../docs/runtime/jsx.md): Built-in JSX and TSX support in Bun with configurable transpilation options
+- [Markdown](../docs/runtime/markdown.md): Parse and render Markdown with Bun's built-in Markdown API, supporting GFM extensions and custom rendering callbacks
+- [ModuleGraph](../docs/runtime/module-graph.md): Run many instances of one app in a single process with Bun.ModuleGraph. Each instance gets fresh module state and its own timers and I/O; compiled code is shared.
+- [Module Resolution](../docs/runtime/module-resolution.md): How Bun resolves modules and handles imports in JavaScript and TypeScript
+- [DNS](../docs/runtime/networking/dns.md): Use Bun's DNS module to resolve DNS records
+- [Fetch](../docs/runtime/networking/fetch.md): Send HTTP requests with Bun's fetch API
+- [TCP](../docs/runtime/networking/tcp.md): Use Bun's native TCP API to implement performance-sensitive systems like database clients, game servers, or anything that needs to communicate over TCP (instead of HTTP)
+- [UDP](../docs/runtime/networking/udp.md): Use Bun's UDP API to implement services with advanced real-time requirements, such as voice chat.
+- [Node-API](../docs/runtime/node-api.md): Use Bun's Node-API module to build native add-ons to Node.js
+- [Node.js Compatibility](../docs/runtime/nodejs-compat.md): Bun's compatibility status with Node.js APIs, modules, and globals
+- [Plugins](../docs/runtime/plugins.md): Universal plugin API for extending Bun's runtime and bundler
+- [Redis](../docs/runtime/redis.md): Use Bun's native Redis client with a Promise-based API
+- [REPL](../docs/runtime/repl.md): An interactive JavaScript and TypeScript REPL with syntax highlighting, history, and tab completion
+- [S3](../docs/runtime/s3.md): Bun provides fast, native bindings for interacting with S3-compatible object storage services.
+- [Secrets](../docs/runtime/secrets.md): Use Bun's Secrets API to store and retrieve sensitive credentials securely
+- [Semver](../docs/runtime/semver.md): Use Bun's semantic versioning API
+- [Shell](../docs/runtime/shell.md): Use Bun's shell scripting API to run shell commands from JavaScript
+- [SQL](../docs/runtime/sql.md): Bun provides native bindings for working with SQL databases through a unified Promise-based API that supports PostgreSQL, MySQL, MariaDB, and SQLite.
+- [SQLite](../docs/runtime/sqlite.md): Bun natively implements a high-performance SQLite3 driver.
+- [Streams](../docs/runtime/streams.md): Use Bun's streams API to work with binary data without loading it all into memory at once
+- [bun create](../docs/runtime/templating/create.md): Create a new Bun project from a React component, a `create-<template>` npm package, a GitHub repo, or a local template
+- [bun init](../docs/runtime/templating/init.md): Scaffold an empty Bun project with the interactive `bun init` command
+- [TOML](../docs/runtime/toml.md): Use Bun's built-in support for TOML files through both runtime APIs and bundler integration
+- [Transpiler](../docs/runtime/transpiler.md): Use Bun's transpiler to transpile JavaScript and TypeScript code
+- [TypeScript](../docs/runtime/typescript.md): Using TypeScript with Bun, including type definitions and compiler options
+- [Utils](../docs/runtime/utils.md): Use Bun's utility functions to work with the runtime
+- [Watch Mode](../docs/runtime/watch-mode.md): Automatic reloading in Bun with --watch and --hot modes
+- [Web APIs](../docs/runtime/web-apis.md): Web-standard APIs supported by Bun for server-side JavaScript
+- [WebView](../docs/runtime/webview.md): Control a headless browser from Bun for automation, testing, and scraping — zero dependencies on macOS, Chrome DevTools Protocol everywhere else
+- [Workers](../docs/runtime/workers.md): Use Bun's Workers API to create and communicate with a new JavaScript instance running on a separate thread while sharing I/O resources with the main thread
+- [XML](../docs/runtime/xml.md): Use Bun's built-in support for XML through both runtime APIs and bundler integration
+- [YAML](../docs/runtime/yaml.md): Use Bun's built-in support for YAML files through both runtime APIs and bundler integration
